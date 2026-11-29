@@ -922,6 +922,7 @@
 
 
 ## momentum
+"Good Girls Go Bad" — Cobra Starship ft. Leighton Meester | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (11-05 pick, still listed on its 11-19 update), a 2009 throwback hook used for before/after glow-up and night-out reveals; the chorus lands as an instant switch | start: the chorus | confirmed: 2026-11-29
 "November" — Past Day | shape: momentum | lane-fit: general | why: SocialBee's trending-songs update of 2026-11-11 features it, a seasonal Past Day bed in the same lane as their "Summer Vibes" (78K posts), no lyric to fight | start: from the top | confirmed: 2026-11-25
 "DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTÉGO MIX)" — ALTÉGO | shape: momentum | lane-fit: any | why: on Buffer's November 2026 list (published 11-03), the loading-screen GRWM trend; a mashup that builds to a hard drop | start: the drop into the Bee Gees hook | confirmed: 2026-11-23
 "Dilruba Dilnasheen" — Rito Riba & Siddhant Kaushal | shape: momentum | lane-fit: general | why: Virlo's #2 Instagram Reels sound for the 7 days to 2026-11-18 (40 new reels), strong with the India-heavy reach | start: the hook | confirmed: 2026-11-23

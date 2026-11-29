@@ -20,6 +20,12 @@ touched.
 
 <!-- entries below, newest first -->
 
+## DgTXvTzSsA9 — [NOT BANKED] DO-NOT-SPLICE (2026-11-29) tombstone (tests 1/2/4) Marcus's Saved, @123makingmusic (a producer/DJ, 15.7k followers): cover is an LA palm-and-towers skyline at dusk, caption "Finding a right EQ curve > finding a right person", a beatmaker meme (18.6k likes). No girl to camera, no man in a premise, no blank. Judged on cover and caption, never downloaded · https://www.instagram.com/reel/DgTXvTzSsA9/ · first-seen 2026-11-29
+
+## DgT1zzDomJV — [NOT BANKED] DO-NOT-SPLICE (2026-11-29) tombstone (tests 2/4) @hothighpriestess to camera, card "You're gonna be a multi millionaire." Served free, transcribed: "You're gonna be rich. You're gonna be a multi-millionaire. You're gonna be in headlines. You are going to live in your dream apartment... and here's exactly how you're gonna do it step-by-step." Manifestation aimed at her own (women) audience, every outcome filled in, then a step-by-step promise: no man, no blank. Scratch copy only, never in clips/ · https://www.instagram.com/reel/DgT1zzDomJV/ · first-seen 2026-11-29
+
+## DgT10iSoBln — [NOT BANKED] DO-NOT-SPLICE (2026-11-29) tombstone (tests 2/4) @hothighpriestess, same take as DgT1zzDomJV under a different card ("get ready. insanely good news."). Served free, transcribed: identical script ("You're gonna be rich. You're gonna be a multi-millionaire..."). No man, no blank. Scratch copy only, never in clips/ · https://www.instagram.com/reel/DgT10iSoBln/ · first-seen 2026-11-29
+
 ## DgQRmVfshpA — [NOT BANKED] DO-NOT-SPLICE (2026-11-28) tombstone (test 4, and test 2 audience fit) @chelskocoaching to camera, card "THAT'S A HUSBAND" / "he's a homebody", caption "Hold on to him": a re-upload of the same script judged on DgLMUWnSRC5 (11-26: a filled list, no blank, husband framing). Withheld, public fetch failed (exit 2), judged on the 11-26 transcript; never fetched, never in clips/ · https://www.instagram.com/reel/DgQRmVfshpA/ · first-seen 2026-11-28
 
 ## DgQGsAWo_HA — [NOT BANKED] DO-NOT-SPLICE (2026-11-28) tombstone (tests 2/6) @hothighpriestess at a podcast mic, card "instantly appear attractive". Served free, transcribed: "How do you instantly appear attractive to someone?" (0.0-2.2s), then manifestation affirmations for women ("I don't chase, I attract"). No man in her sentence, setup 2.2s. Scratch copy only, never in clips/ · https://www.instagram.com/reel/DgQGsAWo_HA/ · first-seen 2026-11-28

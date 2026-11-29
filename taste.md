@@ -1,6 +1,6 @@
 # taste.md — what the audiences actually reward (rewritten every scan from live insights)
 Derived data, full overwrite each scan. History lives in git. Read with catalog.md.
-Refreshed 2026-11-28 (25 imabgold reels 11-18 → 11-28, 25 bambi reels 10-14 → 11-04, full insights incl. skip rate on all 50).
+Refreshed 2026-11-29 (25 imabgold reels 11-19 → 11-29, 25 bambi reels 10-14 → 11-04, full insights incl. skip rate on all 50).
 
 ## universal
 - **Skip rate is the early tell; watch time is not.** On both accounts the best reel has the lowest
@@ -16,12 +16,12 @@ Refreshed 2026-11-28 (25 imabgold reels 11-18 → 11-28, 25 bambi reels 10-14 �
 - **A pitch, a tutorial or a personal setup tour in the opener is not a hook.** They hold longest and
   travel least.
 
-## @imabgold — 25 reels, 2026-11-18 → 2026-11-28
+## @imabgold — 25 reels, 2026-11-19 → 2026-11-29
 Top 3 by saves+shares
-- `Df7uwORjq1W` 11-19 · 3,638,003 views / 94,243 shares / 19,625 saves / 9.1s / 29.2% — "the sexiest
+- `Df7uwORjq1W` 11-19 · 3,698,807 views / 95,871 shares / 20,037 saves / 9.1s / 29.2% — "the sexiest
   thing a man can do is not abs, not a car, not money" → storing his API keys in a .env file. WHY:
   three eliminations the viewer agrees with, then a habit every dev owns and can tag a friend over.
-- `Df-NagsjEMm` 11-20 · 595,760 / 10,573 / 2,232 / 6.7s / 34.9% — same opener → going from
+- `Df-NagsjEMm` 11-20 · 599,939 / 10,751 / 2,249 / 6.7s / 34.9% — same opener → going from
   localhost:3000 to a published .com. WHY: the shipping moment, a milestone every builder has had.
 - `Df8EGmRjphy` 11-19 · 25,292 / 710 / 103 / 8.3s / 37.9% — "men, what is the equivalent for you that
   is flowers for a girl?" WHY: a question with one open slot, answered by one ownable object.
@@ -29,21 +29,22 @@ Top 3 by saves+shares
   for a Claude…", a NEW opener, the best of the last seven days) · `DgBABbIiQBh` 11-21 26,674 / 459
   (the .env opener re-aired).
 Bottom 3 by saves+shares (matured, over 36h)
-- `DgGJg9LjRpH` 11-23 · 3,353 / 27 / 3 / 5.5s / 41.0% — "what makes somebody attractive… building an
+- `DgQqdX5Mn3L` 11-27 · 3,181 / 5 / 7 / 5.7s / 41.0% — "being ripped is not the only way to look hot":
+  a reassurance, not a premise with a blank.
+- `DgQPAQeJ-ij` 11-27 · 1,536 / 25 / 3 / 4.7s / 52.9% — the @chelskocoaching "obsessed" donor again:
+  a fresh donor under a proven object still did not carry it.
+- `DgGJg9LjRpH` 11-23 · 3,362 / 27 / 3 / 5.5s / 40.9% — "what makes somebody attractive… building an
   app": the object is a whole activity, not one ownable thing.
-- `Df50moctD_A` 11-19 · 9,047 / 16 / 23 / 11.2s / 39.7% — "he uses the Claude Ultra plan": a setup
-  walkthrough in place of a premise.
-- `DgLFZRTz7TB` 11-25 · 2,243 / 32 / 10 / 6.7s / 44.1% — new @chelskocoaching "obsessed" donor → .env:
-  the proven object under a fresh donor did not carry it.
 Early reads (under 36h, judge next scan)
-- `DgQrDI5JOIw` 11-27 · 5,466 / 16 / 28 / 53.9% ("women with a lot of ambition have to date men with
-  more") · `DgQ_FTEsYF8` 11-28 · 3,284 / 21 (the .env opener, fifth airing) · `DgQqdX5Mn3L` 11-27 ·
-  3,059 / 4 ("being ripped is not the only way") · `DgRTt5Us60Z` 11-28 · 1,785 / 2 · `DgQPAQeJ-ij`
-  11-27 · 1,511 / 24 / 4.7s ("obsessed" donor again).
+- `DgTky7yNun5` 11-29 · 6,036 / 35 / 20 / 7.6s / 44.4% ("the sexiest thing a man can do is use one of
+  his two free Fable resets": the proven opener with a NEW object, hours old) · `DgQ_FTEsYF8` 11-28 ·
+  4,261 / 32 / 33.9% (the .env opener, fifth airing) · `DgTPQ7ngYx8` 11-28 · 2,695 / 5 ("ambition"
+  opener re-aired) · `DgRTt5Us60Z` 11-28 · 1,840 / 2. `DgQrDI5JOIw` (first "ambition" airing) matured
+  at 6,522 / 21 / 36 saves / 52.8% skip.
 Top 3 by avg watch time
-- `DgJdtcVtEpJ` 15.9s (15 shares) · `Df8dC7Wtnwd` 15.5s (113, GTA 6 "Chad GPT" skit) · `Df50moctD_A` 11.2s (16).
+- `DgJdtcVtEpJ` 15.6s (15 shares) · `Df8dC7Wtnwd` 15.5s (113, GTA 6 "Chad GPT" skit) · `Df50moctD_A` 11.1s (17).
 Bottom 3 by avg watch time (matured)
-- `DgIgm6wjiui` 5.0s / 41.0% · `DgF7yAhDUx0` 5.2s / 48.0% · `DgBNpafDIaS` 5.3s / 44.2%.
+- `DgQPAQeJ-ij` 4.7s / 52.9% · `DgIgm6wjiui` 5.0s / 41.0% · `DgF7yAhDUx0` 5.2s / 47.9%.
 What works
 - The elimination opener ("not abs, not a car, not money") + ONE habit or milestone every dev owns
   (.env, localhost → .com). That pairing produced the two biggest reels.
@@ -51,11 +52,11 @@ What works
   man can say") answered by one ownable object: the 25-30k tier, and the only fresh openers that
   cleared 20k in the last week.
 What dies
-- The same proven opener re-aired: the .env opener fell 3.64M → 26.7k (11-21) → 3.3k (11-28, early);
+- The same proven opener re-aired: the .env opener fell 3.70M → 27.2k (11-21) → 4.3k (11-28);
   "when a man comes home from work" ×4 (4-20k).
 - Objects that are an activity ("building an app") rather than a thing or a moment.
 - Personal setup tours and walkthroughs: the longest holds, 15-16 shares.
-- The 11-25 → 11-28 run sits at 1.5-8k across nine posts, the one new-opener exception aside (11-24, 29.7k).
+- The 11-25 → 11-28 run sits at 1.5-8.4k across ten posts, and re-airing the "ambition" opener the next day halved it (6.5k → 2.7k); the one new-opener exception aside (11-24, 29.7k).
 
 ## @bambi.map — 25 reels, 2026-10-14 → 2026-11-04 (no new post since 11-04)
 Top 3 by saves+shares (thin axis: nothing has cleared 1 combined, so read views and hold)

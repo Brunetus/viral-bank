@@ -136,6 +136,7 @@ measures tests 5/6, rewrites the entry, and moves the line here as `re-measured`
 ## re-measure
 
 ## processed
+2026-11-29 DgTXvTzSsA9 @123makingmusic https://www.instagram.com/reel/DgTXvTzSsA9/ — tombstone (tests 1/2/4). Producer's EQ-curve meme over a skyline, no girl to camera. Judged on cover and caption.
 2026-11-23 Df6sbuuCUpC @thebigjakeyd https://www.instagram.com/reel/Df6sbuuCUpC/ — tombstone (test 1). A man playing GTA on a couch. Fetched through the throwaway (ig-fetch); creator lookup cut by Graph code 4.
 2026-11-23 Df7iBRLML6y @oboycaleb_ https://www.instagram.com/reel/Df7iBRLML6y/ — tombstone (tests 2/4). Colombian women by a pool, a "buenos días mi amor" language bit, no premise about men. Fetched through the throwaway (ig-fetch); creator lookup cut by Graph code 4.
 2026-11-23 Df45u4jxvEh @spinwithdylan https://www.instagram.com/reel/Df45u4jxvEh/ — tombstone (test 1). Phone filming a TV news segment about GTA 6. Fetched through the throwaway (ig-fetch); creator lookup cut by Graph code 4.
