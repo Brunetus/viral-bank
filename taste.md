@@ -1,6 +1,6 @@
 # taste.md — what the audiences actually reward (rewritten every scan from live insights)
 Derived data, full overwrite each scan. History lives in git. Read with catalog.md.
-Refreshed 2026-11-29 (25 imabgold reels 11-19 → 11-29, 25 bambi reels 10-14 → 11-04, full insights incl. skip rate on all 50).
+Refreshed 2026-11-30 (25 imabgold reels 11-19 → 11-29, 25 bambi reels 10-14 → 11-04, full insights incl. skip rate on all 50).
 
 ## universal
 - **Skip rate is the early tell; watch time is not.** On both accounts the best reel has the lowest
@@ -18,14 +18,14 @@ Refreshed 2026-11-29 (25 imabgold reels 11-19 → 11-29, 25 bambi reels 10-14 �
 
 ## @imabgold — 25 reels, 2026-11-19 → 2026-11-29
 Top 3 by saves+shares
-- `Df7uwORjq1W` 11-19 · 3,698,807 views / 95,871 shares / 20,037 saves / 9.1s / 29.2% — "the sexiest
+- `Df7uwORjq1W` 11-19 · 3,747,902 views / 97,108 shares / 20,385 saves / 9.1s / 29.2% — "the sexiest
   thing a man can do is not abs, not a car, not money" → storing his API keys in a .env file. WHY:
   three eliminations the viewer agrees with, then a habit every dev owns and can tag a friend over.
-- `Df-NagsjEMm` 11-20 · 599,939 / 10,751 / 2,249 / 6.7s / 34.9% — same opener → going from
+- `Df-NagsjEMm` 11-20 · 604,436 / 10,875 / 2,275 / 6.7s / 34.9% — same opener → going from
   localhost:3000 to a published .com. WHY: the shipping moment, a milestone every builder has had.
 - `Df8EGmRjphy` 11-19 · 25,292 / 710 / 103 / 8.3s / 37.9% — "men, what is the equivalent for you that
   is flowers for a girl?" WHY: a question with one open slot, answered by one ownable object.
-  Runners-up: `DgGwNDCNHqY` 11-24 29,696 / 430 / 249 ("the three sexiest things a man can say? he pays
+  Runners-up: `DgGwNDCNHqY` 11-24 30,571 / 438 / 258 ("the three sexiest things a man can say? he pays
   for a Claude…", a NEW opener, the best of the last seven days) · `DgBABbIiQBh` 11-21 26,674 / 459
   (the .env opener re-aired).
 Bottom 3 by saves+shares (matured, over 36h)
@@ -36,11 +36,13 @@ Bottom 3 by saves+shares (matured, over 36h)
 - `DgGJg9LjRpH` 11-23 · 3,362 / 27 / 3 / 5.5s / 40.9% — "what makes somebody attractive… building an
   app": the object is a whole activity, not one ownable thing.
 Early reads (under 36h, judge next scan)
-- `DgTky7yNun5` 11-29 · 6,036 / 35 / 20 / 7.6s / 44.4% ("the sexiest thing a man can do is use one of
-  his two free Fable resets": the proven opener with a NEW object, hours old) · `DgQ_FTEsYF8` 11-28 ·
-  4,261 / 32 / 33.9% (the .env opener, fifth airing) · `DgTPQ7ngYx8` 11-28 · 2,695 / 5 ("ambition"
-  opener re-aired) · `DgRTt5Us60Z` 11-28 · 1,840 / 2. `DgQrDI5JOIw` (first "ambition" airing) matured
-  at 6,522 / 21 / 36 saves / 52.8% skip.
+- `DgVYsVABrb2` 11-29 · 13,278 / 174 / 50 / 8.4s / 34.7% ("what do men spend their money on if they
+  don't have…": a NEW opener, a question with one slot; best skip rate since the 11-24 opener and the
+  strongest first day of the week) · `DgTky7yNun5` 11-29 · 8,726 / 60 / 33 / 7.5s / 44.2% (the "two
+  free Fable resets" object on the sexiest-thing opener, still climbing).
+- Matured: `DgQ_FTEsYF8` 11-28 · 4,295 / 32 (the .env opener, fifth airing) · `DgTPQ7ngYx8` 11-28 ·
+  2,913 / 8 ("ambition" re-aired) · `DgRTt5Us60Z` 11-28 · 1,842 / 2 / 45.2%. `DgQrDI5JOIw` (first
+  "ambition" airing) 6,999 / 23 / 42 saves / 52.1% skip.
 Top 3 by avg watch time
 - `DgJdtcVtEpJ` 15.6s (15 shares) · `Df8dC7Wtnwd` 15.5s (113, GTA 6 "Chad GPT" skit) · `Df50moctD_A` 11.1s (17).
 Bottom 3 by avg watch time (matured)
@@ -56,7 +58,7 @@ What dies
   "when a man comes home from work" ×4 (4-20k).
 - Objects that are an activity ("building an app") rather than a thing or a moment.
 - Personal setup tours and walkthroughs: the longest holds, 15-16 shares.
-- The 11-25 → 11-28 run sits at 1.5-8.4k across ten posts, and re-airing the "ambition" opener the next day halved it (6.5k → 2.7k); the one new-opener exception aside (11-24, 29.7k).
+- The 11-25 → 11-28 run sits at 1.5-8.8k across ten posts, and re-airing the "ambition" opener the next day halved it (7.0k → 2.9k). The exceptions are both NEW openers with a slot (11-24 30.6k, 11-29 13.3k in its first day).
 
 ## @bambi.map — 25 reels, 2026-10-14 → 2026-11-04 (no new post since 11-04)
 Top 3 by saves+shares (thin axis: nothing has cleared 1 combined, so read views and hold)
