@@ -11,6 +11,7 @@
      At 3-4 posts/day on one account alone that means 100+, not 20. Current
      pool: 170 entry lines as of 2026-10-18. The pool is over target, so the
      +5-per-scan floor no longer binds.
+     2026-12-01: +1 added ("Housewife" Tate McRae, SocialBee entry dated 10-21), 0 RE-CONFIRMED, 0 dropped. One search; no roundup dated December yet. No IG audio url (time).
      2026-11-25: +1 added ("November" Past Day, SocialBee 11-11), 0 RE-CONFIRMED (Virlo still at the 11-18 week, already stamped), 0 dropped. One search; no IG audio url. "Vintage November" seen on Virlo but no artist named, not added.
      2026-11-24: +1 added ("Love Me" JMSN, SocialBee list dated 11-19), 0 RE-CONFIRMED (Virlo still at the 11-18 week, already stamped), 0 dropped. One search; no IG audio url (time).
      2026-11-23: +3 added ("DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTÉGO MIX)" ALTÉGO and "November Rain" Guns N' Roses from Buffer's November list; "Dilruba Dilnasheen" Rito Riba & Siddhant Kaushal, Virlo #2, artist now named), 1 RE-CONFIRMED (Flower In A Hurricane), 0 dropped. One search; no IG audio urls looked up (time).
@@ -922,6 +923,7 @@
 
 
 ## momentum
+"Housewife" — Tate McRae | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (entry dated 2026-10-21, still on its page as of the 11-19 update) names it a rising soundtrack for confident, playful Reels; a strutting pop beat for a reveal or a swagger walk-in | start: the hook | confirmed: 2026-12-01
 "Good Girls Go Bad" — Cobra Starship ft. Leighton Meester | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (11-05 pick, still listed on its 11-19 update), a 2009 throwback hook used for before/after glow-up and night-out reveals; the chorus lands as an instant switch | start: the chorus | confirmed: 2026-11-29
 "November" — Past Day | shape: momentum | lane-fit: general | why: SocialBee's trending-songs update of 2026-11-11 features it, a seasonal Past Day bed in the same lane as their "Summer Vibes" (78K posts), no lyric to fight | start: from the top | confirmed: 2026-11-25
 "DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTÉGO MIX)" — ALTÉGO | shape: momentum | lane-fit: any | why: on Buffer's November 2026 list (published 11-03), the loading-screen GRWM trend; a mashup that builds to a hard drop | start: the drop into the Bee Gees hook | confirmed: 2026-11-23
