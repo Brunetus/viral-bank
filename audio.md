@@ -11,6 +11,7 @@
      At 3-4 posts/day on one account alone that means 100+, not 20. Current
      pool: 170 entry lines as of 2026-10-18. The pool is over target, so the
      +5-per-scan floor no longer binds.
+     2026-12-02: +0 added, 0 RE-CONFIRMED, 0 dropped. One search; still no December roundup (newest dated: SocialBee 11-19 "Love Me" JMSN, already in the pool).
      2026-12-01: +1 added ("Housewife" Tate McRae, SocialBee entry dated 10-21), 0 RE-CONFIRMED, 0 dropped. One search; no roundup dated December yet. No IG audio url (time).
      2026-11-25: +1 added ("November" Past Day, SocialBee 11-11), 0 RE-CONFIRMED (Virlo still at the 11-18 week, already stamped), 0 dropped. One search; no IG audio url. "Vintage November" seen on Virlo but no artist named, not added.
      2026-11-24: +1 added ("Love Me" JMSN, SocialBee list dated 11-19), 0 RE-CONFIRMED (Virlo still at the 11-18 week, already stamped), 0 dropped. One search; no IG audio url (time).
