@@ -20,6 +20,25 @@ touched.
 
 <!-- entries below, newest first -->
 
+## Dgbihc4hDze — a woman to camera (borrowed opener, creator unknown) against white louvre doors, pale blue "alo" crewneck, hair pulled back, full-bleed 1440x2560, white word card "Guys literally only want one thing..." building word by word; says "Guys literally only want one thing." then a hard cut at 3.13s to @samoilovart's own payoff (a clone-trooper helmet build with a rifle, card "For a clanker to break in so they can blast its shiny metal rear")
+- source: @samoilovart | https://www.instagram.com/reel/Dgbihc4hDze/          <- [premise] lane, business_discovery read 12-02 (media withheld; logged-out public fetch exit 2; throwaway paused). Fetched logged out, no cookies, by Grok on 12-02 and attached to the Asana scan card; judged here
+- lane: premise
+- first-seen: 2026-12-02 | status: FRESH
+- stats-at-capture: not recorded at the 07:30 probe (media withheld); caption "Guys, agreed??". Host account 209,997 followers (09-29 read)
+- joke-structure: n/a — opener donor (the host uses it exactly this way: her line, hard cut to the object)
+- the-beat: cut at 3.10s, after "thing." (word ends 3.04s; the host's own cut to the helmet is at 3.13s, so stop a frame or two before it and never let the helmet in)
+- audio-model: original sound (attach in-app, NEVER bake — rule 92)
+- her-audio: her own voice, clean, no music under her line (mean -18.5 dB over the whole 10.3s; the host's payoff after 3.13s is a different audio bed). Confirm in-app which sound the reel carries before attaching
+- pairs-with: the one thing he actually wants: his Claude 20x Max plan, tokens resetting, his app live on a real .com. Same frame as `one_thing`, `DAI2HgtRHzM` and the `DZK5SnhtGag` borrowed-opener pattern from the same host; space them apart
+- premise: "Guys literally only want one thing." (spoken, verbatim; card matches with a trailing "...")
+- slot: "only want one thing" -> ONE object the cut shows. She never names it, so the blank stays open at the cut; the innuendo is the setup and the object is the turn
+- setup-length: 3.04s to the end of "thing." (she finishes it: yes). Passes test 6 at the floor, short of the 4-5s band; there is nothing more of her to extend into
+- hero-test: hero. Men are the subject of her sentence and what they want is the payoff; it's a knowing tease, not a put-down
+- addresses: men ("Guys", to camera) / recognises: the man watching who owns the object. Same person
+- original: no — a copy. Chain: woman creator unknown -> borrowed by @samoilovart (Dgbihc4hDze). Same host and same borrowed-opener shape as `DZK5SnhtGag` (the 1001_spend opener); credit @samoilovart as aired until the original is found
+- clean-window: n/a — OPENER donor (her line IS the hook); her footage is 0.00-3.13s only
+- file: clips/Dgbihc4hDze.mp4 (10.3s, 1440x2560, VP9)
+
 ## DgYVFXLoWDw — @datingwithgracie (Gracie Pleschourt, the real woman behind banked `DQvT1RngKx6`) to camera in the driver's seat of a car under a glass roof, cream zip hoodie over a black vest, long blonde hair, full-bleed 1080x1920, serif card "IF YOU WANT TO MAKE THE BEST 1ST IMPRESSION / On a first date..." then "Be a standout" and "Being a standout is much simpler...", white word captions mid-frame; says "If you want to really win a woman over on a first date, here's what you should do: be a standout. And this has literally nothing to do with the amount of money you make, how tall you are, or whether you rank top 10 in the sexiest man alive list. No, really, being a standout is much simpler than that." then answers it herself from 17.9s ("it's doing the small things, like opening doors...")
 - source: @datingwithgracie | https://www.instagram.com/reel/DgYVFXLoWDw/          <- [premise] lane, business_discovery read 12-01 (media withheld; logged-out public fetch failed 07:35; throwaway paused). Fetched logged out, no cookies, by Grok on 12-01 and attached to the Asana scan card; judged here
 - lane: premise
