@@ -20,6 +20,29 @@ touched.
 
 <!-- entries below, newest first -->
 
+## DgdVkOIT6xc — @jilliangerhardt (Jillian Gerhardt, a real woman) to camera in the passenger seat of a truck, cream Santa sweatshirt, long highlighted hair, full-bleed 720x1280, small white top card "Husbands are impossible to buy Christmas presents for" plus bold word captions mid-frame with a red highlight word; says "Husbands are impossible to buy Christmas presents for. Because anything this man actually wants, he's already bought himself." then goes on about tools and "I don't need anything" to 70s
+- source: @jilliangerhardt | https://www.instagram.com/reel/DgdVkOIT6xc/          <- [saved] lane, business_discovery read in the 12-03 catch-up (the 07:30 scan stopped early on Mac sleep and skipped her); media_url served, judged here
+- lane: premise
+- first-seen: 2026-12-03 | status: FRESH (SEASONAL: Christmas gifting, best used before Dec 25)
+- stats-at-capture: 72,001 likes / 4,725 comments about 20 hours after posting, 4.4x her 16,251 median over 25 posts, 1,235,751 followers
+- joke-structure: n/a — opener donor
+- the-beat: cut at 4.05s, after "for." (word ends 4.00s, "Because" starts 4.16s, a clean gap). Longer option: cut at 7.2s after "he's already bought himself" (ends 7.16s, "And everything" starts 7.44s) and show the thing he already bought himself
+- audio-model: original sound (attach in-app, NEVER bake — rule 92)
+- her-audio: her own voice in a parked truck, no music under it (mean -16.5 dB over the first 8s); confirm in-app that the reel's sound is her original audio before attaching
+- pairs-with: the one gift he actually wants, which he already bought himself: his Claude 20x Max plan, tokens resetting, his app on a real .com. The 7.2s cut is the stronger joke (he already bought it); the 4.05s cut is the cleaner blank
+- premise: "Husbands are impossible to buy Christmas presents for." (spoken, verbatim; top card matches) + optional "Because anything this man actually wants, he's already bought himself."
+- slot: "impossible to buy for" / "anything this man actually wants, he's already bought himself" -> ONE object the cut shows him already owning
+- setup-length: 4.0s to the end of "for." (7.2s to the end of "himself.") (she finishes it: yes). Inside the 4-5s band at the short cut
+- hero-test: hero. The husband is the subject and the joke flatters him: he already has everything he wants and buys it himself. Fond, not a put-down
+- addresses: wives (caption "So what are we getting our husbands for Christmas?") / recognises: the man watching who already bought himself the object. Different people, same as `DAI2HgtRHzM`'s wife-voice frame; the cut makes him the hero
+- original: yes — creator's own upload (no credit in the caption, no other watermark)
+- clean-window: n/a — OPENER donor (her setup card IS the hook)
+- file: clips/DgdVkOIT6xc.mp4 (70.1s, 720x1280, H.264)
+
+## DgduIpHoyHN — [NOT BANKED] DO-NOT-SPLICE (2026-12-03) tombstone (tests 2/3) @casiahwest, a podcast clip of a woman at a mic, card "All men are 💅", copied from @therealemilylin. Transcribed: "all men are gay, at least 80%... the suppression of their desire for other men causes them so much anger and resentment towards women". A put-down of men with no blank. Scratch copy only, never in clips/ · https://www.instagram.com/reel/DgduIpHoyHN/ · first-seen 2026-12-03
+
+## DgdeUsVhSSd — [NOT BANKED] DO-NOT-SPLICE (2026-12-03) tombstone (test 4, also addresses women) @jilliangerhardt in a truck, card "Find You a Working Man". Transcribed: "You want to change your life? Find you a working man. Comes home dirty... lives and breathes acts of service... That's a factory setting." Positive and the man is the hero, but it's advice to women and every line fills itself, so no blank. Scratch copy only, never in clips/ · https://www.instagram.com/reel/DgdeUsVhSSd/ · first-seen 2026-12-03
+
 ## Dgbihc4hDze — a woman to camera (borrowed opener, creator unknown) against white louvre doors, pale blue "alo" crewneck, hair pulled back, full-bleed 1440x2560, white word card "Guys literally only want one thing..." building word by word; says "Guys literally only want one thing." then a hard cut at 3.13s to @samoilovart's own payoff (a clone-trooper helmet build with a rifle, card "For a clanker to break in so they can blast its shiny metal rear")
 - source: @samoilovart | https://www.instagram.com/reel/Dgbihc4hDze/          <- [premise] lane, business_discovery read 12-02 (media withheld; logged-out public fetch exit 2; throwaway paused). Fetched logged out, no cookies, by Grok on 12-02 and attached to the Asana scan card; judged here
 - lane: premise
