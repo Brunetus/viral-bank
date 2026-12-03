@@ -20,6 +20,8 @@ touched.
 
 <!-- entries below, newest first -->
 
+## DgdA_t9BS-A — [NOT BANKED] DO-NOT-SPLICE (2026-12-03) tombstone (test 6) @samoilovart borrowed opener, a woman to camera in a car (long dark hair, "NYAN GEAR" watermark bottom centre, so a copy of a copy), caption "Guys, agreed?". Fetched logged out by Grok 12-03 and attached to the Asana scan card. Transcribed: "What the hell do men want?" (0.00-1.82s) "Watch this." (2.02-2.58s), then a "THIS!" card and the host's helmet montage. The premise is right (positive, men the subject, a clean blank) but the setup is 1.8s, 2.6s with "watch this", under the 3s floor. If the original turns up (look for the NYAN GEAR source) with a longer setup, judge that copy. Scratch copy only, never in clips/ · https://www.instagram.com/reel/DgdA_t9BS-A/ · first-seen 2026-12-03
+
 ## DgdVkOIT6xc — @jilliangerhardt (Jillian Gerhardt, a real woman) to camera in the passenger seat of a truck, cream Santa sweatshirt, long highlighted hair, full-bleed 720x1280, small white top card "Husbands are impossible to buy Christmas presents for" plus bold word captions mid-frame with a red highlight word; says "Husbands are impossible to buy Christmas presents for. Because anything this man actually wants, he's already bought himself." then goes on about tools and "I don't need anything" to 70s
 - source: @jilliangerhardt | https://www.instagram.com/reel/DgdVkOIT6xc/          <- [saved] lane, business_discovery read in the 12-03 catch-up (the 07:30 scan stopped early on Mac sleep and skipped her); media_url served, judged here
 - lane: premise
