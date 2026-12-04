@@ -20,6 +20,8 @@ touched.
 
 <!-- entries below, newest first -->
 
+## DggGV0SMREq — [NOT BANKED] DUPLICATE (2026-12-04) of banked `DgGh9VGSPO6`: @chelskocoaching re-uploaded the same video on 12-03 (same 35.4s length, same white lace top on the bed, same card "WHAT MAKES A WOMAN OBSESSED WITH A MAN", same words "What makes a woman obsessed with a man? I'm a woman, so I can tell you. It's not the money, it's not the abs." ending 6.78s, same "#1" card at 7.0s). New caption: "It's not chasing her, showering her with attention or being available 24/7". Fetched logged out by Grok 12-04. 814 likes / 18 comments at the 12-04 probe (median 193, 351,419 followers), so the premise performs twice on this account. Use `DgGh9VGSPO6`; if an architect needs the re-upload's audio for "Use Audio", this is the alternate. Scratch copy only, never in clips/ · https://www.instagram.com/reel/DggGV0SMREq/ · first-seen 2026-12-04
+
 ## DgQzRG-BoR4 — [NOT BANKED] DO-NOT-SPLICE (2026-12-04) tombstone (test 1) @lucasyu.14 chess reel from Marcus's Saved: a man at a mic over a chess board, caption "this.", 41,658 likes. No girl to camera, no premise about men. Judged free on the cover (Graph withholds the video) · https://www.instagram.com/reel/DgQzRG-BoR4/ · first-seen 2026-12-04
 
 ## DgPeEBBuopE — [NOT BANKED] DO-NOT-SPLICE (2026-12-04) tombstone (tests 1/2/4) @scaledthinking AI-chip news explainer from Marcus's Saved (Taalas model burned into a chip, AMD bought it), 91,291 likes. Cover is a chip graphic, no person, no premise about men. Judged free on the cover and caption · https://www.instagram.com/reel/DgPeEBBuopE/ · first-seen 2026-12-04
