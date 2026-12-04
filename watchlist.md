@@ -187,6 +187,8 @@ dead 2026-11-06 (profile 404 on Instagram, gone not just unreadable; Grok relay)
 @itsmanuelarx [saved] — added 2026-11-23 via Marcus's Saved DfoHJWrBjUc; woman, silent text-card skits about dating and Claude (tests 1/8 on that reel). Unprobed: Graph code 4 on 11-23.
 @girlsnextdoorplayboyfans [saved] — added 2026-11-23 via Marcus's Saved DerHBDIRO8L; Playboy fan page, old TV interview reposts (test 1). Unprobed: Graph code 4 on 11-23.
 @123makingmusic [saved] — added 2026-11-29 via Marcus's Saved DgTXvTzSsA9; producer/DJ (JP to US), beatmaker memes over city b-roll, no girl to camera (test 1). 15.7k followers, readable (business_discovery ok).
+@lucasyu.14 [saved] — added 2026-12-04 via Marcus's Saved DgQzRG-BoR4 (tombstone, test 1). Lucas, 360 followers, chess creator, man to camera over a board. Readable (business), fails test 1 himself.
+@scaledthinking [saved] — added 2026-12-04 via Marcus's Saved DgPeEBBuopE (tombstone, tests 1/2/4). Scaled Thinking, 15,218 followers, business/tech/AI-tools explainers over graphics, no person to camera. Readable (business).
 
 ## Old lanes (tech / general / sports / family) — format-capture only since 2026-09-17
 

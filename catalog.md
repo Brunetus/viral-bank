@@ -20,6 +20,10 @@ touched.
 
 <!-- entries below, newest first -->
 
+## DgQzRG-BoR4 — [NOT BANKED] DO-NOT-SPLICE (2026-12-04) tombstone (test 1) @lucasyu.14 chess reel from Marcus's Saved: a man at a mic over a chess board, caption "this.", 41,658 likes. No girl to camera, no premise about men. Judged free on the cover (Graph withholds the video) · https://www.instagram.com/reel/DgQzRG-BoR4/ · first-seen 2026-12-04
+
+## DgPeEBBuopE — [NOT BANKED] DO-NOT-SPLICE (2026-12-04) tombstone (tests 1/2/4) @scaledthinking AI-chip news explainer from Marcus's Saved (Taalas model burned into a chip, AMD bought it), 91,291 likes. Cover is a chip graphic, no person, no premise about men. Judged free on the cover and caption · https://www.instagram.com/reel/DgPeEBBuopE/ · first-seen 2026-12-04
+
 ## DgdA_t9BS-A — [NOT BANKED] DO-NOT-SPLICE (2026-12-03) tombstone (test 6) @samoilovart borrowed opener, a woman to camera in a car (long dark hair, "NYAN GEAR" watermark bottom centre, so a copy of a copy), caption "Guys, agreed?". Fetched logged out by Grok 12-03 and attached to the Asana scan card. Transcribed: "What the hell do men want?" (0.00-1.82s) "Watch this." (2.02-2.58s), then a "THIS!" card and the host's helmet montage. The premise is right (positive, men the subject, a clean blank) but the setup is 1.8s, 2.6s with "watch this", under the 3s floor. If the original turns up (look for the NYAN GEAR source) with a longer setup, judge that copy. Scratch copy only, never in clips/ · https://www.instagram.com/reel/DgdA_t9BS-A/ · first-seen 2026-12-03
 
 ## DgdVkOIT6xc — @jilliangerhardt (Jillian Gerhardt, a real woman) to camera in the passenger seat of a truck, cream Santa sweatshirt, long highlighted hair, full-bleed 720x1280, small white top card "Husbands are impossible to buy Christmas presents for" plus bold word captions mid-frame with a red highlight word; says "Husbands are impossible to buy Christmas presents for. Because anything this man actually wants, he's already bought himself." then goes on about tools and "I don't need anything" to 70s
@@ -266,7 +270,7 @@ touched.
 ## Dfmib7DxsTf — @ashleahoess to camera in her kitchen (black V-neck, cutting board and jars in the foreground), full-bleed; burned card "The right woman adds this to your life" 0-2s while she says "Guys, do you know what I think a woman should bring to a man's life?", then she steps back from the phone and answers "color" at 4.04s
 - source: @ashleahoess | https://www.instagram.com/reel/Dfmib7DxsTf/          <- on the [premise] watchlist since 2026-09-29; bio "Helping men navigate modern dating"
 - lane: premise
-- first-seen: 2026-11-12 | status: FRESH
+- first-seen: 2026-11-12 | status: STALE (2026-12-04)
 - stats-at-capture: 2,524 likes / 178 comments (1.56x her median of 1,731; 349,275 followers; Graph-served, zero cookie cost)
 - joke-structure: n/a — opener donor
 - the-beat: cut at 3.6s, the frame her question finishes on ("...to a man's life?" ends 3.62s); her own answer "color" starts 4.04s, so cut before it

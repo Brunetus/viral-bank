@@ -11,6 +11,7 @@
      At 3-4 posts/day on one account alone that means 100+, not 20. Current
      pool: 170 entry lines as of 2026-10-18. The pool is over target, so the
      +5-per-scan floor no longer binds.
+     2026-12-04: +0 added, 2 RE-CONFIRMED ("Love Me" JMSN, "Housewife" Tate McRae, both still on SocialBee's page), 0 dropped. One search; still no December roundup (a que.es piece dated 12-01 names Sabrina Carpenter and Madonna but no titles).
      2026-12-02: +0 added, 0 RE-CONFIRMED, 0 dropped. One search; still no December roundup (newest dated: SocialBee 11-19 "Love Me" JMSN, already in the pool).
      2026-12-01: +1 added ("Housewife" Tate McRae, SocialBee entry dated 10-21), 0 RE-CONFIRMED, 0 dropped. One search; no roundup dated December yet. No IG audio url (time).
      2026-11-25: +1 added ("November" Past Day, SocialBee 11-11), 0 RE-CONFIRMED (Virlo still at the 11-18 week, already stamped), 0 dropped. One search; no IG audio url. "Vintage November" seen on Virlo but no artist named, not added.
@@ -883,7 +884,7 @@
 
 "See You Again" — Tyler, The Creator ft. Kali Uchis | shape: quiet-confession | lane-fit: any | why: listed for jokes AND for special moments, so it holds a dry line without turning it sentimental | start: on the hook | url: https://www.instagram.com/reels/audio/239175870199817/ | confirmed: 2026-10-06
 
-"Love Me" — JMSN | shape: quiet-confession | lane-fit: any | why: SocialBee's trending-sounds list dated 2026-11-19 names it a current Reels sound; a slow, low R&B vocal that sits under a soft admission without pushing it | start: on the first vocal line | confirmed: 2026-11-24
+"Love Me" — JMSN | shape: quiet-confession | lane-fit: any | why: SocialBee's trending-sounds list dated 2026-11-19 names it a current Reels sound; a slow, low R&B vocal that sits under a soft admission without pushing it | start: on the first vocal line | confirmed: 2026-12-04
 "Hate That I Made You Love Me" — Ariana Grande | shape: quiet-confession | lane-fit: any | why: the reflective, slightly nostalgic cinematic bed of the week — for an admission the speaker is not entirely proud of | start: on the first vocal line | url: https://www.instagram.com/reels/audio/2422397121605345/ | confirmed: 2026-10-06
 
 "Heaven Must Be Missing an Angel" — Tavares | shape: quiet-confession | lane-fit: any | why: running under moments that feel exactly right; warm enough to carry an understated line about something finally working | start: on the vocal | url: https://www.instagram.com/reels/audio/185706688978501/ | confirmed: 2026-10-06
@@ -924,7 +925,7 @@
 
 
 ## momentum
-"Housewife" — Tate McRae | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (entry dated 2026-10-21, still on its page as of the 11-19 update) names it a rising soundtrack for confident, playful Reels; a strutting pop beat for a reveal or a swagger walk-in | start: the hook | confirmed: 2026-12-01
+"Housewife" — Tate McRae | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (entry dated 2026-10-21, still on its page as of the 11-19 update) names it a rising soundtrack for confident, playful Reels; a strutting pop beat for a reveal or a swagger walk-in | start: the hook | confirmed: 2026-12-04
 "Good Girls Go Bad" — Cobra Starship ft. Leighton Meester | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (11-05 pick, still listed on its 11-19 update), a 2009 throwback hook used for before/after glow-up and night-out reveals; the chorus lands as an instant switch | start: the chorus | confirmed: 2026-11-29
 "November" — Past Day | shape: momentum | lane-fit: general | why: SocialBee's trending-songs update of 2026-11-11 features it, a seasonal Past Day bed in the same lane as their "Summer Vibes" (78K posts), no lyric to fight | start: from the top | confirmed: 2026-11-25
 "DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTÉGO MIX)" — ALTÉGO | shape: momentum | lane-fit: any | why: on Buffer's November 2026 list (published 11-03), the loading-screen GRWM trend; a mashup that builds to a hard drop | start: the drop into the Bee Gees hook | confirmed: 2026-11-23
