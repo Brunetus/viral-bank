@@ -11,6 +11,7 @@
      At 3-4 posts/day on one account alone that means 100+, not 20. Current
      pool: 170 entry lines as of 2026-10-18. The pool is over target, so the
      +5-per-scan floor no longer binds.
+     2026-12-06: +0 added, 3 RE-CONFIRMED ("Love Me" JMSN, "November" Past Day, "Housewife" Tate McRae, all on SocialBee's November log), 0 dropped. One search; still no December roundup with a track list.
      2026-12-05: +0 added, 3 RE-CONFIRMED ("Love Me" JMSN and "Housewife" Tate McRae on SocialBee, "Patient Zero" Taylor Swift on Buffer/SocialPilot), 0 dropped. One search; still no December roundup.
      2026-12-04: +0 added, 2 RE-CONFIRMED ("Love Me" JMSN, "Housewife" Tate McRae, both still on SocialBee's page), 0 dropped. One search; still no December roundup (a que.es piece dated 12-01 names Sabrina Carpenter and Madonna but no titles).
      2026-12-02: +0 added, 0 RE-CONFIRMED, 0 dropped. One search; still no December roundup (newest dated: SocialBee 11-19 "Love Me" JMSN, already in the pool).
@@ -885,7 +886,7 @@
 
 "See You Again" — Tyler, The Creator ft. Kali Uchis | shape: quiet-confession | lane-fit: any | why: listed for jokes AND for special moments, so it holds a dry line without turning it sentimental | start: on the hook | url: https://www.instagram.com/reels/audio/239175870199817/ | confirmed: 2026-10-06
 
-"Love Me" — JMSN | shape: quiet-confession | lane-fit: any | why: SocialBee's trending-sounds list dated 2026-11-19 names it a current Reels sound; a slow, low R&B vocal that sits under a soft admission without pushing it | start: on the first vocal line | confirmed: 2026-12-05
+"Love Me" — JMSN | shape: quiet-confession | lane-fit: any | why: SocialBee's trending-sounds list dated 2026-11-19 names it a current Reels sound; a slow, low R&B vocal that sits under a soft admission without pushing it | start: on the first vocal line | confirmed: 2026-12-06
 "Hate That I Made You Love Me" — Ariana Grande | shape: quiet-confession | lane-fit: any | why: the reflective, slightly nostalgic cinematic bed of the week — for an admission the speaker is not entirely proud of | start: on the first vocal line | url: https://www.instagram.com/reels/audio/2422397121605345/ | confirmed: 2026-10-06
 
 "Heaven Must Be Missing an Angel" — Tavares | shape: quiet-confession | lane-fit: any | why: running under moments that feel exactly right; warm enough to carry an understated line about something finally working | start: on the vocal | url: https://www.instagram.com/reels/audio/185706688978501/ | confirmed: 2026-10-06
@@ -926,9 +927,9 @@
 
 
 ## momentum
-"Housewife" — Tate McRae | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (entry dated 2026-10-21, still on its page as of the 11-19 update) names it a rising soundtrack for confident, playful Reels; a strutting pop beat for a reveal or a swagger walk-in | start: the hook | confirmed: 2026-12-05
+"Housewife" — Tate McRae | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (entry dated 2026-10-21, still on its page as of the 11-19 update) names it a rising soundtrack for confident, playful Reels; a strutting pop beat for a reveal or a swagger walk-in | start: the hook | confirmed: 2026-12-06
 "Good Girls Go Bad" — Cobra Starship ft. Leighton Meester | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (11-05 pick, still listed on its 11-19 update), a 2009 throwback hook used for before/after glow-up and night-out reveals; the chorus lands as an instant switch | start: the chorus | confirmed: 2026-11-29
-"November" — Past Day | shape: momentum | lane-fit: general | why: SocialBee's trending-songs update of 2026-11-11 features it, a seasonal Past Day bed in the same lane as their "Summer Vibes" (78K posts), no lyric to fight | start: from the top | confirmed: 2026-11-25
+"November" — Past Day | shape: momentum | lane-fit: general | why: SocialBee's trending-songs update of 2026-11-11 features it, a seasonal Past Day bed in the same lane as their "Summer Vibes" (78K posts), no lyric to fight | start: from the top | confirmed: 2026-12-06
 "DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTÉGO MIX)" — ALTÉGO | shape: momentum | lane-fit: any | why: on Buffer's November 2026 list (published 11-03), the loading-screen GRWM trend; a mashup that builds to a hard drop | start: the drop into the Bee Gees hook | confirmed: 2026-11-23
 "Dilruba Dilnasheen" — Rito Riba & Siddhant Kaushal | shape: momentum | lane-fit: general | why: Virlo's #2 Instagram Reels sound for the 7 days to 2026-11-18 (40 new reels), strong with the India-heavy reach | start: the hook | confirmed: 2026-11-23
 "Underneath the Tree" — Kelly Clarkson | shape: momentum | lane-fit: any | why: on Buffer's November 2026 list (published 11-03) for festive content; a bright Christmas build that carries a holiday montage or gift reveal, seasonal so expect it to fade after December | start: the chorus entry | confirmed: 2026-11-21

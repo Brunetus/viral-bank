@@ -11,6 +11,8 @@ Filler rule: skip any shortcode already under `## processed` or already a catalo
 measures tests 5/6, rewrites the entry, and moves the line here as `re-measured`.
 
 ## inbox
+Db_GfcHMXRj @zizi.build https://www.instagram.com/reel/Db_GfcHMXRj/
+<!-- 2026-12-06: Db_GfcHMXRj UNGATED, left here. Older than the 25 media Graph returns (no caption, no cover), the logged-out fetch found no video (exit 2), and ig-fetch.sh is paused (Marcus 11-27). Withheld, queued: first call when the pause lifts. The creator's 25 readable posts are a man-at-desk AI-meme format. -->
 <!-- 2026-11-19: read-saved.sh exit 3 "no Local State" (this session could not read the Chrome profile). The 3 lines from 11-18 were gated: 2 BANKED, 1 tombstoned. -->
 <!-- ⚠⚠ 2026-11-17 — READ-SAVED.SH RETURNED THE WRONG GRID AGAIN (sixth time: 10-07, 10-14, 10-24, 10-26, 10-28, 11-17). NOT A REAL INBOX; 23 LINES REMOVED.
      read-saved.sh exited 0, "24 on grid, 23 new appended", and all 23 appended lines were @imabgold's OWN reels
@@ -136,6 +138,7 @@ measures tests 5/6, rewrites the entry, and moves the line here as `re-measured`
 ## re-measure
 
 ## processed
+2026-12-06 DeAkRb_gJNc @zizi.build https://www.instagram.com/reel/DeAkRb_gJNc/ — tombstone (tests 1/8). A man at a desk under a long text card naming Claude, Cursor, Codex; caption "POV: you discovered AI agents". Judged on cover and caption.
 2026-12-04 DgQzRG-BoR4 @lucasyu.14 https://www.instagram.com/reel/DgQzRG-BoR4/ — tombstone (test 1). A man at a mic over a chess board, caption "this.". Judged on cover and caption.
 2026-12-04 DgPeEBBuopE @scaledthinking https://www.instagram.com/reel/DgPeEBBuopE/ — tombstone (tests 1/2/4). AI-chip news over a graphic, no person. Judged on cover and caption.
 2026-11-29 DgTXvTzSsA9 @123makingmusic https://www.instagram.com/reel/DgTXvTzSsA9/ — tombstone (tests 1/2/4). Producer's EQ-curve meme over a skyline, no girl to camera. Judged on cover and caption.

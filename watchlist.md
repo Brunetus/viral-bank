@@ -189,6 +189,7 @@ dead 2026-11-06 (profile 404 on Instagram, gone not just unreadable; Grok relay)
 @123makingmusic [saved] — added 2026-11-29 via Marcus's Saved DgTXvTzSsA9; producer/DJ (JP to US), beatmaker memes over city b-roll, no girl to camera (test 1). 15.7k followers, readable (business_discovery ok).
 @lucasyu.14 [saved] — added 2026-12-04 via Marcus's Saved DgQzRG-BoR4 (tombstone, test 1). Lucas, 360 followers, chess creator, man to camera over a board. Readable (business), fails test 1 himself.
 @scaledthinking [saved] — added 2026-12-04 via Marcus's Saved DgPeEBBuopE (tombstone, tests 1/2/4). Scaled Thinking, 15,218 followers, business/tech/AI-tools explainers over graphics, no person to camera. Readable (business).
+@zizi.build [saved] — added 2026-12-06 via Marcus's Saved DeAkRb_gJNc (tombstone, tests 1/8) and Db_GfcHMXRj (ungated, withheld). Azeez, 6,072 followers, AI-agents meme reels, a man at a desk under text cards. Readable (business), fails test 1 himself.
 
 ## Old lanes (tech / general / sports / family) — format-capture only since 2026-09-17
 
