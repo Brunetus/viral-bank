@@ -886,7 +886,7 @@
 
 "See You Again" — Tyler, The Creator ft. Kali Uchis | shape: quiet-confession | lane-fit: any | why: listed for jokes AND for special moments, so it holds a dry line without turning it sentimental | start: on the hook | url: https://www.instagram.com/reels/audio/239175870199817/ | confirmed: 2026-10-06
 
-"Love Me" — JMSN | shape: quiet-confession | lane-fit: any | why: SocialBee's trending-sounds list dated 2026-11-19 names it a current Reels sound; a slow, low R&B vocal that sits under a soft admission without pushing it | start: on the first vocal line | confirmed: 2026-12-06
+"Love Me" — JMSN | shape: quiet-confession | lane-fit: any | why: SocialBee's trending-sounds list dated 2026-11-19 names it a current Reels sound; a slow, low R&B vocal that sits under a soft admission without pushing it | start: on the first vocal line | confirmed: 2026-12-07
 "Hate That I Made You Love Me" — Ariana Grande | shape: quiet-confession | lane-fit: any | why: the reflective, slightly nostalgic cinematic bed of the week — for an admission the speaker is not entirely proud of | start: on the first vocal line | url: https://www.instagram.com/reels/audio/2422397121605345/ | confirmed: 2026-10-06
 
 "Heaven Must Be Missing an Angel" — Tavares | shape: quiet-confession | lane-fit: any | why: running under moments that feel exactly right; warm enough to carry an understated line about something finally working | start: on the vocal | url: https://www.instagram.com/reels/audio/185706688978501/ | confirmed: 2026-10-06
@@ -927,7 +927,7 @@
 
 
 ## momentum
-"Housewife" — Tate McRae | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (entry dated 2026-10-21, still on its page as of the 11-19 update) names it a rising soundtrack for confident, playful Reels; a strutting pop beat for a reveal or a swagger walk-in | start: the hook | confirmed: 2026-12-06
+"Housewife" — Tate McRae | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (entry dated 2026-10-21, still on its page as of the 11-19 update) names it a rising soundtrack for confident, playful Reels; a strutting pop beat for a reveal or a swagger walk-in | start: the hook | confirmed: 2026-12-07
 "Good Girls Go Bad" — Cobra Starship ft. Leighton Meester | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (11-05 pick, still listed on its 11-19 update), a 2009 throwback hook used for before/after glow-up and night-out reveals; the chorus lands as an instant switch | start: the chorus | confirmed: 2026-11-29
 "November" — Past Day | shape: momentum | lane-fit: general | why: SocialBee's trending-songs update of 2026-11-11 features it, a seasonal Past Day bed in the same lane as their "Summer Vibes" (78K posts), no lyric to fight | start: from the top | confirmed: 2026-12-06
 "DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTÉGO MIX)" — ALTÉGO | shape: momentum | lane-fit: any | why: on Buffer's November 2026 list (published 11-03), the loading-screen GRWM trend; a mashup that builds to a hard drop | start: the drop into the Bee Gees hook | confirmed: 2026-11-23

@@ -11,7 +11,9 @@ Filler rule: skip any shortcode already under `## processed` or already a catalo
 measures tests 5/6, rewrites the entry, and moves the line here as `re-measured`.
 
 ## inbox
+Ddmw2IVg1T5 @ralphgambino https://www.instagram.com/reel/Ddmw2IVg1T5/
 Db_GfcHMXRj @zizi.build https://www.instagram.com/reel/Db_GfcHMXRj/
+<!-- 2026-12-07: Ddmw2IVg1T5 UNGATED, left here. @ralphgambino is a personal account (business_discovery error 110), so no caption or cover; the logged-out fetch found no video (exit 2) and ig-fetch.sh is paused (Marcus 11-27). Withheld, queued: first call when the pause lifts. Db_GfcHMXRj still waiting for the same reason. -->
 <!-- 2026-12-06: Db_GfcHMXRj UNGATED, left here. Older than the 25 media Graph returns (no caption, no cover), the logged-out fetch found no video (exit 2), and ig-fetch.sh is paused (Marcus 11-27). Withheld, queued: first call when the pause lifts. The creator's 25 readable posts are a man-at-desk AI-meme format. -->
 <!-- 2026-11-19: read-saved.sh exit 3 "no Local State" (this session could not read the Chrome profile). The 3 lines from 11-18 were gated: 2 BANKED, 1 tombstoned. -->
 <!-- ⚠⚠ 2026-11-17 — READ-SAVED.SH RETURNED THE WRONG GRID AGAIN (sixth time: 10-07, 10-14, 10-24, 10-26, 10-28, 11-17). NOT A REAL INBOX; 23 LINES REMOVED.
