@@ -198,6 +198,7 @@ touched.
 ## Df7iBRLML6y — [NOT BANKED] tombstone (tests 2/4) @oboycaleb_, from Marcus's Saved: Colombian women in bikinis by a pool, "Colombia, we don't say morning, we say buenos días mi amor...", a language bit, no premise about men · https://www.instagram.com/reel/Df7iBRLML6y/ · first-seen 2026-11-23
 ## Df6sbuuCUpC — [NOT BANKED] tombstone (test 1) @thebigjakeyd, from Marcus's Saved: a man on a couch playing GTA, captions "what are you doing, gotta get ripped for my girl Lucia... get up your fat ass and real life" · https://www.instagram.com/reel/Df6sbuuCUpC/ · first-seen 2026-11-23
 ## Df8nU9CoDxK — [NOT BANKED] DO-NOT-SPLICE (2026-11-20) tombstone (tests 1/6, list opener) @datingwjessie (3,301 likes, 6.8x median), to camera with earphones, card "hottest things a guy can do:" (28.3s). She never SAYS the premise: the card carries it and her speech opens straight into the list at 0.76s ("Asks good questions. Communicates. Is curious about you... Gives you flowers without you asking for flowers..."). No spoken setup (test 1), 0s of setup (test 6), and a list-promise opener with no blank. Downloaded free on Graph media_url, frames + mlx_whisper; clip file kept for the 6b prune. · https://www.instagram.com/reel/Df8nU9CoDxK/ · first-seen 2026-11-20
+- USED 2026-12-07 (Marc via Grok, card 1221264668000249): opener of the @philippwagenaar Eclip donor recut (reels-ios/review/philipp-1207-donor), 0.00-3.25 s "Asks good questions. Communicates.", 22,228 likes at fetch. Do not reuse.
 ## Dfv-lgCxy4O — @thatgirlwiththecake (borrowed, inside @thatnickpowersguy's stitch) to camera in a kitchen (black backwards cap, long wavy hair, black hoodie), full-bleed; burned card "To the men that don't cheat..." plus word captions; says "So, men that don't cheat? ... What are you doing right now?" and the stitch hard-cuts to Nick Powers' roller-coaster spreadsheet at 5.46s
 - source: @thatnickpowersguy (from Marcus's Saved) | https://www.instagram.com/reel/Dfv-lgCxy4O/          <- Nicholas Powers, "I make spreadsheets", 208,903 followers; caption "Stitch with thatgirlwiththecake"
 - lane: premise
@@ -238,7 +239,7 @@ touched.
 ## DIMl8GRSmVA — @realmarciereeves to camera in her car (black tank, dark hair, driver's seat), full-bleed; word captions; says "A friendly reminder to all the men out there that being ripped is not the only way to look hot", then "it's not! okay? we're inclusive now", and fills the blank herself at ~8s with "girlies like dad bods okay, pudge is in"
 - source: @realmarciereeves | https://www.instagram.com/reel/DIMl8GRSmVA/          <- from Marcus's Saved (inbox since 11-14); creator on the [premise] watchlist since 2026-11-13 (Marcus's own request); Marcie Reeves, bio "if I don't make you laugh, at least I'm nice to look at", 385,751 followers
 - lane: premise
-- first-seen: 2026-11-17 | status: FRESH
+- first-seen: 2026-11-17 | status: STALE (2026-12-08)
 - stats-at-capture: n/a (older than her last 25 on Graph, fetched through the throwaway; Marcus's save is the spike signal)
 - joke-structure: n/a — opener donor
 - the-beat: cut at 4.9s, the frame her premise finishes on ("...the only way to look hot" ends 4.89s, a 0.32s pause follows, "it's not! okay?" starts 5.21s)
@@ -256,7 +257,7 @@ touched.
 ## DAI2HgtRHzM — @esthersarphatie to camera in a bright living room (grey halter dress, grey sofa, mountain window behind), full-bleed; colour word captions; says "When a man comes home from work, there's only one thing he really wants. He wants to have..." and answers "a little bit of peace and quiet" from 4.6s
 - source: @esthersarphatie (browsed) | https://www.instagram.com/reel/DAI2HgtRHzM/          <- found on the throwaway tag page #whatmenwant; creator on the [premise] watchlist since 2026-09-27 (C6OUCQWtMQi from her, same grammar); Esther Sarphatie, relationship coach, 605,765 followers
 - lane: premise
-- first-seen: 2026-11-17 | status: FRESH
+- first-seen: 2026-11-17 | status: STALE (2026-12-08)
 - stats-at-capture: 214,907 likes (throwaway tag page, 2024-09-20 post; older than her 25 on Graph, so no account-median ratio)
 - joke-structure: n/a — opener donor
 - the-beat: cut at 4.5s, after "He wants to have" (silence 4.56s), before "a little bit of peace" lands. The tighter cut is 2.9s after "really wants", but that is under the 3s floor, so use 4.5s
@@ -391,6 +392,7 @@ touched.
 - original: yes — creator's own upload, no watermark, no repost chain
 - ⚠ guard 7 note: her ACCOUNT sells coaching (bio link funnel). This 6.43s reel carries no CTA, no code and no product in any frame or word, so it was banked; flip to AD-REJECTED on Marcus's word
 - clean-window: n/a — OPENER donor (her setup card IS the hook)
+- USED 2026-12-07 (Marc via Grok, card 1221264668000249): opener of the @philippwagenaar Eclip reel (customer), her 0.000-3.733 s, silent in the file + Use audio kit. 5th airing overall.
 - file: clips/DYH7OUkMOUw.mp4 (6.43s, 1080x1920; only 0.00-3.55 is the donor beat)
 
 ## DbqLa2UTlUI — @brennaberg handheld selfie in her kitchen, black tank, full-bleed, burned card "Call me crazy, but I think the sexiest thing that a man can do" held 0.00-4.40s, then her answer
