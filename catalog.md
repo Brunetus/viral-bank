@@ -20,6 +20,25 @@ touched.
 
 <!-- entries below, newest first -->
 
+## Dgp-71mRmbp — @brennaberg low-angle handheld selfie, lilac zip sweater, beige ceiling behind, full-bleed, small burned white card at the top "I think my favourite thing about men is" (visible 0-2s on a 1 fps sheet, gone by 3s), then a long silent "thinking" stare
+- source: @brennaberg | https://www.instagram.com/reel/Dgp-71mRmbp/          <- watchlist [premise] lane, scan 12-08 queued it (Graph withholds the video); fetched logged out by Grok with yt-dlp 12-08 and attached to Asana card 1220037126947603
+- lane: premise
+- first-seen: 2026-12-08 | status: FRESH
+- stats-at-capture: 9,732 likes / 127 comments at the 12-08 probe, posted 2026-12-07 17:38 UTC; her video median 130 likes at that probe, so about 75x; 380,431 followers. Caption is only hashtags (#relationships #friendship #bestfriend)
+- joke-structure: n/a — opener donor. HER own joke is the anti-answer: 9s of silent searching, then "You actually think I had something?" (12.10-13.76s), which makes men the butt. That payoff is cut away; never let the stare run long
+- the-beat: cut at 3.05s, right after the drawn-out "is...". Word stamps (mlx-whisper): I 0.00 / think 0.26 / my 0.38 / favorite 0.64 / thing 1.04 / about 1.30 / men 1.66 / is... 2.08-3.00. Loudness: speech -13 to -20 dB to 3.0s, then -54 to -63 dB (dead silence) from 3.0s to about 11.5s
+- audio-model: original sound (attach in-app, NEVER bake — rule 92)
+- her-audio: original sound — her voice only, no music bed (the 3-11s gap measures -62 dB). Verify in-app
+- pairs-with: one thing he does or makes, shown straight away: the app shipped, the thing fixed, the plan he made. The man watching answers her blank
+- premise: "I think my favourite thing about men is…" (spoken verbatim; the card reads the same, British "favourite")
+- slot: "my favourite thing about men is ___" -> ONE trait or act he shows. Open superlative, no elimination
+- setup-length: 3.05s spoken (0.00-3.05, premise complete). A hold into her silent upward look can stretch it to about 4.0s, but past that the stare starts to read as "she can't think of anything" (her joke), so 4.0s is the ceiling
+- hero-test: the premise itself praises men (passes). Her own payoff mocks them, which is why the cut stays at 3.05-4.0s
+- addresses: the general listener, about "men" / recognises: the man watching. Same person
+- original: yes — creator's own upload, no watermark. Same creator as the USED `DbqLa2UTlUI` ("the sexiest thing a man can do"); this is a different frame (favourite thing, not sexiest act)
+- clean-window: n/a — OPENER donor (her setup card IS the hook)
+- file: clips/Dgp-71mRmbp.mp4 (14.14s, 1080x1920, VP9 + HE-AAC; only 0.00-3.05, at most 4.0, is the donor beat)
+
 ## DgnqbjXsXOn — [NOT BANKED] DO-NOT-SPLICE (2026-12-07) tombstone (tests 2/4/6) @chelskocoaching, her to camera in a grey top on a white couch, card "WOMEN DON'T WANT A NICE GUY... OR A BAD BOY". Transcribed: "Nobody talks about this, but women don't actually want a nice guy." (0.0-2.8s), then "Everything you know about this is wrong." (3.3-4.9s). The opener says what women do NOT want, an elimination, not a positive premise about men, and it closes on itself with no blank; she fills the answer herself at 53.3s ("what a woman really wants is a secure man who knows who the fuck he is"). Setup is 2.8s, or 4.9s with the second line, which still leaves no slot. Fetched logged out by Grok 12-07 (59.3s, 720x1280, VP9). Scratch copy only, never in clips/ · https://www.instagram.com/reel/DgnqbjXsXOn/ · first-seen 2026-12-07
 
 ## DeAkRb_gJNc — [NOT BANKED] DO-NOT-SPLICE (2026-12-06) tombstone (tests 1/8) @zizi.build reel from Marcus's Saved: a man from behind at a standing desk with monitors under a long text card ("when my Oura ring detects a cortisol spike... Claude emails me... Cursor spins up 6 agents... I genuinely feel like a 10x engineer"), caption "POV: you discovered AI agents", 8,922 likes, posted 2026-10-02. No girl to camera, no premise about men, names Claude and AI coding tools. Judged free on the cover (Graph withholds the video) · https://www.instagram.com/reel/DeAkRb_gJNc/ · first-seen 2026-12-06
