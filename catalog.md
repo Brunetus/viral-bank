@@ -19,6 +19,7 @@ re-downloading a clip already judged. FRESH clips and entries are never
 touched.
 
 <!-- entries below, newest first -->
+## DgsD7OFsErl — [NOT BANKED] DO-NOT-SPLICE (2026-12-09) tombstone (tests 1/4/6) @chelskocoaching, a woman in a white tied shirt on a podcast set (mic, black slat wall) talking to an off-camera host, not to camera. Caption premise 'Why are women attracted to BAD BOYS? It's not necessarily the bad behavior. It's the confidence...' is never said as an opener: the clip starts mid-answer ('you're mine I want you' 0-1.5s, 'I'm committing to you, this is what I want', 'it makes us feel safe because we feel chosen and held'), so there is no setup and no blank. Free Graph download to scratch (43.8s), frames 0-7s read, never in clips/ · https://www.instagram.com/reel/DgsD7OFsErl/ · first-seen 2026-12-09
 
 ## Dgp-71mRmbp — @brennaberg low-angle handheld selfie, lilac zip sweater, beige ceiling behind, full-bleed, small burned white card at the top "I think my favourite thing about men is" (visible 0-2s on a 1 fps sheet, gone by 3s), then a long silent "thinking" stare
 - source: @brennaberg | https://www.instagram.com/reel/Dgp-71mRmbp/          <- watchlist [premise] lane, scan 12-08 queued it (Graph withholds the video); fetched logged out by Grok with yt-dlp 12-08 and attached to Asana card 1220037126947603

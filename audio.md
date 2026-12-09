@@ -839,6 +839,7 @@
 
 
 ## quiet-confession
+"Yellow" — Coldplay | shape: quiet-confession | lane-fit: any | why: named the "hello December" sound in an early-December 2026 roundup; soft, warm build that sits under a reflective month-opener or a sincere line without fighting it | start: the first verse | confirmed: 2026-12-09
 "November Rain" — Guns N' Roses | shape: quiet-confession | lane-fit: any | why: on Buffer's November 2026 list (published 11-03), the seasonal piano-ballad trend; the slow piano intro sits under a straight-faced confession | start: the piano intro | confirmed: 2026-11-23
 "Yummy Little Day" — @emilogue | shape: quiet-confession | lane-fit: family/food | why: 59K posts — sweet playful bed made for makers, bakers and small handmade moments; the warmest option on the current lists | start: from the top | confirmed: 2026-11-01
 "Patient Zero" — Taylor Swift | shape: quiet-confession | lane-fit: any | why: the closing line is the payoff the whole cut waits for, so it plays straight under a reveal held to the last beat; 53k reels and climbing in its first weeks | start: cold, land the final line on the reveal | confirmed: 2026-12-05
@@ -927,6 +928,8 @@
 
 
 ## momentum
+"Deck The Halls (Jazz)" — Global Genius | shape: momentum | lane-fit: any | why: a 2026-12-02 to 12-10 roundup lists it at peak stage (~971K reels), the jazz carol behind Rockefeller Center's Santa-arrival reel; bright swing bed for any holiday reveal. Seasonal, shelf life to Dec 25 | start: from the top | confirmed: 2026-12-09
+"Vogue" — Madonna | shape: momentum | lane-fit: general | why: the same early-December roundup has it back for salon and outfit reels; the "strike a pose" hook turns a plain walk-in or reveal into a runway beat | start: the "strike a pose" hook | confirmed: 2026-12-09
 "Housewife" — Tate McRae | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (entry dated 2026-10-21, still on its page as of the 11-19 update) names it a rising soundtrack for confident, playful Reels; a strutting pop beat for a reveal or a swagger walk-in | start: the hook | confirmed: 2026-12-08
 "Good Girls Go Bad" — Cobra Starship ft. Leighton Meester | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (11-05 pick, still listed on its 11-19 update), a 2009 throwback hook used for before/after glow-up and night-out reveals; the chorus lands as an instant switch | start: the chorus | confirmed: 2026-11-29
 "November" — Past Day | shape: momentum | lane-fit: general | why: SocialBee's trending-songs update of 2026-11-11 features it, a seasonal Past Day bed in the same lane as their "Summer Vibes" (78K posts), no lyric to fight | start: from the top | confirmed: 2026-12-08
