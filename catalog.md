@@ -222,7 +222,7 @@ touched.
 ## Dfv-lgCxy4O — @thatgirlwiththecake (borrowed, inside @thatnickpowersguy's stitch) to camera in a kitchen (black backwards cap, long wavy hair, black hoodie), full-bleed; burned card "To the men that don't cheat..." plus word captions; says "So, men that don't cheat? ... What are you doing right now?" and the stitch hard-cuts to Nick Powers' roller-coaster spreadsheet at 5.46s
 - source: @thatnickpowersguy (from Marcus's Saved) | https://www.instagram.com/reel/Dfv-lgCxy4O/          <- Nicholas Powers, "I make spreadsheets", 208,903 followers; caption "Stitch with thatgirlwiththecake"
 - lane: premise
-- first-seen: 2026-11-19 | status: FRESH
+- first-seen: 2026-11-19 | status: STALE (2026-12-10)
 - stats-at-capture: 51,630 likes / 1,537 comments (40.1x account median of 1,326 across his 23 videos)
 - joke-structure: n/a — opener donor
 - the-beat: cut at 5.3s, after "right now?" (word ends 5.26s), before Nick's "So I put together a spreadsheet" at 5.46s
@@ -240,7 +240,7 @@ touched.
 ## Df0VzIQxYVh — unnamed woman (borrowed, inside @gustavburton's reel) to camera in a car (platinum-blonde bob, black top, heavy beauty filter), full-bleed; glowing word captions over a blurred band across her face; says "The f***ing hottest thing to me is when a guy isn't afraid to..." and fills it with "grunt and growl in my ear" from 5.0s
 - source: @gustavburton (from Marcus's Saved) | https://www.instagram.com/reel/Df0VzIQxYVh/          <- Gustav Burton, racing driver, 1,245,482 followers; caption "I guess I'm the hottest guy"
 - lane: premise
-- first-seen: 2026-11-19 | status: FRESH
+- first-seen: 2026-11-19 | status: STALE (2026-12-10)
 - stats-at-capture: 154,294 likes / 452 comments (1.2x account median of 127,461 across his 21 videos; a big account, so the ratio is low, the count is high)
 - joke-structure: n/a — opener donor
 - the-beat: cut at 5.0s, after "isn't afraid to" (word "to" ends 5.00s), before "grunt" lands
