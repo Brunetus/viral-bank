@@ -191,6 +191,8 @@ dead 2026-11-06 (profile 404 on Instagram, gone not just unreadable; Grok relay)
 @scaledthinking [saved] — added 2026-12-04 via Marcus's Saved DgPeEBBuopE (tombstone, tests 1/2/4). Scaled Thinking, 15,218 followers, business/tech/AI-tools explainers over graphics, no person to camera. Readable (business).
 @zizi.build [saved] — added 2026-12-06 via Marcus's Saved DeAkRb_gJNc (tombstone, tests 1/8) and Db_GfcHMXRj (ungated, withheld). Azeez, 6,072 followers, AI-agents meme reels, a man at a desk under text cards. Readable (business), fails test 1 himself.
 @ralphgambino [saved] (unreadable) — added 2026-12-07 via Marcus's Saved Ddmw2IVg1T5 (ungated, withheld). business_discovery error 110 "cannot be found" (personal account); the logged-out fetch found no video (exit 2). Waits for the throwaway pause to lift.
+@acknowledge.ai [saved] — added 2026-12-11 via Marcus's Saved De3AroLzCnQ (ungated, withheld). "Acknowledge AI by Pubity", 834,526 followers, AI news/entertainment aggregator (its own posts fail test 1; a possible donor source if the saved reel opens on a borrowed woman-to-camera clip). Readable (business); the reel is older than its last 25 posts and the logged-out fetch found no video. Waits for the throwaway pause to lift.
+@dukegomez7 [saved] — added 2026-12-11 via Marcus's Saved DeQEB1GPiwt (ungated, withheld). Duke Gomez, 5,230,086 followers, man-led meme/skit creator with a merch shop (fails test 1 himself; a possible donor source). Readable (business); the reel is older than his last 25 posts and the logged-out fetch found no video. Waits for the throwaway pause to lift.
 
 ## Old lanes (tech / general / sports / family) — format-capture only since 2026-09-17
 

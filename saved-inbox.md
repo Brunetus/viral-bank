@@ -11,8 +11,11 @@ Filler rule: skip any shortcode already under `## processed` or already a catalo
 measures tests 5/6, rewrites the entry, and moves the line here as `re-measured`.
 
 ## inbox
+De3AroLzCnQ @acknowledge.ai https://www.instagram.com/reel/De3AroLzCnQ/
+DeQEB1GPiwt @dukegomez7 https://www.instagram.com/reel/DeQEB1GPiwt/
 Ddmw2IVg1T5 @ralphgambino https://www.instagram.com/reel/Ddmw2IVg1T5/
 Db_GfcHMXRj @zizi.build https://www.instagram.com/reel/Db_GfcHMXRj/
+<!-- 2026-12-11: read-saved.sh exit 0, 24 on grid, 2 new (De3AroLzCnQ @acknowledge.ai, DeQEB1GPiwt @dukegomez7). Both creators readable on Graph but both reels are older than their last 25 posts (no caption, no cover), and the logged-out fetch found no video on either (exit 4 after two misses). UNGATED, queued with the two below: first call when the throwaway pause lifts. Creators added to [saved]. -->
 <!-- 2026-12-08: read-saved.sh exit 0, 24 on grid, 0 new. Both lines above still UNGATED and queued (no logged-out video on either, ig-fetch.sh paused since 11-27); not re-tried today. -->
 <!-- 2026-12-07: Ddmw2IVg1T5 UNGATED, left here. @ralphgambino is a personal account (business_discovery error 110), so no caption or cover; the logged-out fetch found no video (exit 2) and ig-fetch.sh is paused (Marcus 11-27). Withheld, queued: first call when the pause lifts. Db_GfcHMXRj still waiting for the same reason. -->
 <!-- 2026-12-06: Db_GfcHMXRj UNGATED, left here. Older than the 25 media Graph returns (no caption, no cover), the logged-out fetch found no video (exit 2), and ig-fetch.sh is paused (Marcus 11-27). Withheld, queued: first call when the pause lifts. The creator's 25 readable posts are a man-at-desk AI-meme format. -->
