@@ -11,6 +11,7 @@
      At 3-4 posts/day on one account alone that means 100+, not 20. Current
      pool: 170 entry lines as of 2026-10-18. The pool is over target, so the
      +5-per-scan floor no longer binds.
+     2026-12-12: +0 added, 2 RE-CONFIRMED ("Deck The Halls (Jazz)" Global Genius and "White Xmas" Sabrina Carpenter, both on SocialPilot's Dec 2-10 list, White Xmas now in season), 0 dropped. One search; nothing new with a title AND artist.
      2026-12-11: +0 added, 3 RE-CONFIRMED ("Deck The Halls (Jazz)" Global Genius, "Yellow" Coldplay, "Vogue" Madonna, still on SocialPilot's Dec 2-10 list), 0 dropped. One search; New Engen's 12-04 note names a "My Coffee Sounded Weird This Morning" gag and SocialPilot a Hall & Oates grand-opening sound, neither with a title AND artist, so neither added.
      2026-12-10: +0 added, 3 RE-CONFIRMED ("Deck The Halls (Jazz)" Global Genius, "Yellow" Coldplay, "Vogue" Madonna, all on SocialPilot's Dec 2-10 list), 0 dropped. Two searches; Metricool's Dec 2 list not readable from results, a "Hall & Oates" mention carried no title so not added.
      2026-12-06: +0 added, 3 RE-CONFIRMED ("Love Me" JMSN, "November" Past Day, "Housewife" Tate McRae, all on SocialBee's November log), 0 dropped. One search; still no December roundup with a track list.
@@ -930,7 +931,7 @@
 
 
 ## momentum
-"Deck The Halls (Jazz)" — Global Genius | shape: momentum | lane-fit: any | why: a 2026-12-02 to 12-10 roundup lists it at peak stage (~971K reels), the jazz carol behind Rockefeller Center's Santa-arrival reel; bright swing bed for any holiday reveal. Seasonal, shelf life to Dec 25 | start: from the top | confirmed: 2026-12-11
+"Deck The Halls (Jazz)" — Global Genius | shape: momentum | lane-fit: any | why: a 2026-12-02 to 12-10 roundup lists it at peak stage (~971K reels), the jazz carol behind Rockefeller Center's Santa-arrival reel; bright swing bed for any holiday reveal. Seasonal, shelf life to Dec 25 | start: from the top | confirmed: 2026-12-12
 "Vogue" — Madonna | shape: momentum | lane-fit: general | why: the same early-December roundup has it back for salon and outfit reels; the "strike a pose" hook turns a plain walk-in or reveal into a runway beat | start: the "strike a pose" hook | confirmed: 2026-12-11
 "Housewife" — Tate McRae | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (entry dated 2026-10-21, still on its page as of the 11-19 update) names it a rising soundtrack for confident, playful Reels; a strutting pop beat for a reveal or a swagger walk-in | start: the hook | confirmed: 2026-12-08
 "Good Girls Go Bad" — Cobra Starship ft. Leighton Meester | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (11-05 pick, still listed on its 11-19 update), a 2009 throwback hook used for before/after glow-up and night-out reveals; the chorus lands as an instant switch | start: the chorus | confirmed: 2026-11-29
@@ -1009,7 +1010,7 @@
 
 "American Girls" — Harry Styles | shape: momentum | lane-fit: general/travel | why: credited to Harry Styles on SocialPilot's 09-10..24 list for road-trip and destination reels, a second sighting after the 09-10 deferral; driving bed for a moving-camera montage | start: from the top | confirmed: 2026-10-03
 
-"White Xmas" — Sabrina Carpenter | shape: momentum | lane-fit: any | why: listed as trending this week for decorating, baking and cosy-setup content. Banked for completeness and honesty about the source, but it is a December track surfacing in August — do not reach for it until the season turns | start: from the top | url: https://www.instagram.com/reels/audio/721741863307134/ | confirmed: 2026-10-06
+"White Xmas" — Sabrina Carpenter | shape: momentum | lane-fit: any | why: listed as trending this week for decorating, baking and cosy-setup content. Banked for completeness and honesty about the source, but it is a December track surfacing in August — do not reach for it until the season turns | start: from the top | url: https://www.instagram.com/reels/audio/721741863307134/ | confirmed: 2026-12-12
 
 "CHANEL" — Tyla | shape: momentum | lane-fit: general | why: the fashion/lifestyle drive track of the week — steady enough to carry fast cuts without the audio needing a payoff of its own | start: on the beat | url: https://www.instagram.com/reels/audio/821597896913989/ | confirmed: 2026-10-06
 
