@@ -197,7 +197,7 @@ touched.
 - ⛔ OUT OF ROTATION (Marcus 2026-11-23 via Grok 12:20): the blonde woman in the parked car has aired twice on @imabgold (hottest 09-16, fire_dev_v2 09-24); never use her again, in any copy of this clip (DZsw9oGtP0I @tradonatev1, DND-1nVtnNe @wegogym1000).
 - source: @wegogym1000 (browsed, throwaway tag page #sexiestthing) | https://www.instagram.com/reel/DND-1nVtnNe/          <- gym meme page, caption "the hottest thing a guy can do... is actually lifting weights. Lightweight BABYYYYY!"
 - lane: premise
-- first-seen: 2026-11-23 | status: FRESH
+- first-seen: 2026-11-23 | status: STALE (2026-12-14)
 - stats-at-capture: 366,756 likes / 899 comments (browsed tag-page find, posted 2025-08-07; no account baseline, Graph was at its app limit so the account was not probed)
 - joke-structure: n/a — opener donor
 - the-beat: cut at 4.5s, on the held "is" (word "is" runs 3.26-4.54s), before "make" lands at 4.54s

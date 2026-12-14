@@ -11,6 +11,7 @@
      At 3-4 posts/day on one account alone that means 100+, not 20. Current
      pool: 170 entry lines as of 2026-10-18. The pool is over target, so the
      +5-per-scan floor no longer binds.
+     2026-12-14: +0 added, 3 RE-CONFIRMED ("Yellow" Coldplay, "Vogue" Madonna, "Deck The Halls (Jazz)" Global Genius, still on SocialPilot's Dec 2-10 list), 0 dropped. One search; no newer roundup, New Engen's "My Coffee Sounded Weird This Morning" is an original-audio gag with no artist, not added.
      2026-12-12: +0 added, 2 RE-CONFIRMED ("Deck The Halls (Jazz)" Global Genius and "White Xmas" Sabrina Carpenter, both on SocialPilot's Dec 2-10 list, White Xmas now in season), 0 dropped. One search; nothing new with a title AND artist.
      2026-12-11: +0 added, 3 RE-CONFIRMED ("Deck The Halls (Jazz)" Global Genius, "Yellow" Coldplay, "Vogue" Madonna, still on SocialPilot's Dec 2-10 list), 0 dropped. One search; New Engen's 12-04 note names a "My Coffee Sounded Weird This Morning" gag and SocialPilot a Hall & Oates grand-opening sound, neither with a title AND artist, so neither added.
      2026-12-10: +0 added, 3 RE-CONFIRMED ("Deck The Halls (Jazz)" Global Genius, "Yellow" Coldplay, "Vogue" Madonna, all on SocialPilot's Dec 2-10 list), 0 dropped. Two searches; Metricool's Dec 2 list not readable from results, a "Hall & Oates" mention carried no title so not added.
@@ -842,7 +843,7 @@
 
 
 ## quiet-confession
-"Yellow" — Coldplay | shape: quiet-confession | lane-fit: any | why: named the "hello December" sound in an early-December 2026 roundup; soft, warm build that sits under a reflective month-opener or a sincere line without fighting it | start: the first verse | confirmed: 2026-12-11
+"Yellow" — Coldplay | shape: quiet-confession | lane-fit: any | why: named the "hello December" sound in an early-December 2026 roundup; soft, warm build that sits under a reflective month-opener or a sincere line without fighting it | start: the first verse | confirmed: 2026-12-14
 "November Rain" — Guns N' Roses | shape: quiet-confession | lane-fit: any | why: on Buffer's November 2026 list (published 11-03), the seasonal piano-ballad trend; the slow piano intro sits under a straight-faced confession | start: the piano intro | confirmed: 2026-11-23
 "Yummy Little Day" — @emilogue | shape: quiet-confession | lane-fit: family/food | why: 59K posts — sweet playful bed made for makers, bakers and small handmade moments; the warmest option on the current lists | start: from the top | confirmed: 2026-11-01
 "Patient Zero" — Taylor Swift | shape: quiet-confession | lane-fit: any | why: the closing line is the payoff the whole cut waits for, so it plays straight under a reveal held to the last beat; 53k reels and climbing in its first weeks | start: cold, land the final line on the reveal | confirmed: 2026-12-05
@@ -931,8 +932,8 @@
 
 
 ## momentum
-"Deck The Halls (Jazz)" — Global Genius | shape: momentum | lane-fit: any | why: a 2026-12-02 to 12-10 roundup lists it at peak stage (~971K reels), the jazz carol behind Rockefeller Center's Santa-arrival reel; bright swing bed for any holiday reveal. Seasonal, shelf life to Dec 25 | start: from the top | confirmed: 2026-12-12
-"Vogue" — Madonna | shape: momentum | lane-fit: general | why: the same early-December roundup has it back for salon and outfit reels; the "strike a pose" hook turns a plain walk-in or reveal into a runway beat | start: the "strike a pose" hook | confirmed: 2026-12-11
+"Deck The Halls (Jazz)" — Global Genius | shape: momentum | lane-fit: any | why: a 2026-12-02 to 12-10 roundup lists it at peak stage (~971K reels), the jazz carol behind Rockefeller Center's Santa-arrival reel; bright swing bed for any holiday reveal. Seasonal, shelf life to Dec 25 | start: from the top | confirmed: 2026-12-14
+"Vogue" — Madonna | shape: momentum | lane-fit: general | why: the same early-December roundup has it back for salon and outfit reels; the "strike a pose" hook turns a plain walk-in or reveal into a runway beat | start: the "strike a pose" hook | confirmed: 2026-12-14
 "Housewife" — Tate McRae | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (entry dated 2026-10-21, still on its page as of the 11-19 update) names it a rising soundtrack for confident, playful Reels; a strutting pop beat for a reveal or a swagger walk-in | start: the hook | confirmed: 2026-12-08
 "Good Girls Go Bad" — Cobra Starship ft. Leighton Meester | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (11-05 pick, still listed on its 11-19 update), a 2009 throwback hook used for before/after glow-up and night-out reveals; the chorus lands as an instant switch | start: the chorus | confirmed: 2026-11-29
 "November" — Past Day | shape: momentum | lane-fit: general | why: SocialBee's trending-songs update of 2026-11-11 features it, a seasonal Past Day bed in the same lane as their "Summer Vibes" (78K posts), no lyric to fight | start: from the top | confirmed: 2026-12-08
