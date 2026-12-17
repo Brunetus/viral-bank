@@ -149,7 +149,7 @@ touched.
 ## DgI-qrms-pW — @chelskocoaching (the same real woman as `DgGh9VGSPO6`, a second take of the same premise) close straight to camera, grey top and gold hoops for 0-5s, then a white lace top against an ivy wall, full-bleed 720x1280, serif card "WHAT MAKES A WOMAN OBSESSED (IT'S NOT WHAT YOU THINK)" over her word captions for the first ~3s; says "What makes a woman obsessed with a man? Let me tell you, from a woman's perspective, it's not what you think. It's not the money, not the abs, it's not the car." then "What she really wants is…" from 8.5s
 - source: @chelskocoaching | https://www.instagram.com/reel/DgI-qrms-pW/          <- [premise] lane, business_discovery read (media withheld; logged-out fetch failed, fetched by shortcode through ig-fetch 1/8)
 - lane: premise
-- first-seen: 2026-11-25 | status: FRESH
+- first-seen: 2026-11-25 | status: STALE (2026-12-17)
 - stats-at-capture: 241 likes / 4 comments (3.7x account median), posted 2026-11-24, 345,888 followers
 - joke-structure: n/a — opener donor
 - the-beat: cut at 8.2s, after "it's not the car" (word ends 8.03s; "What she really wants" starts 8.48s, never let it in). There is a jump cut at ~5s where her outfit changes
@@ -175,7 +175,7 @@ touched.
 ## DgGh9VGSPO6 — @chelskocoaching (the same real woman as the FRESH-era `DYH7OUkMOUw`) straight to camera on a white bed, white lace crop top, hands behind her head, full-bleed 720x1280, serif card "WHAT MAKES A WOMAN OBSESSED WITH A MAN" over her word captions; says "What makes a woman obsessed with a man? I'm a woman, so I can tell. It's not the money. It's not the abs." then raises a finger at 7.0s for "#1 … he's not available at…"
 - source: @chelskocoaching | https://www.instagram.com/reel/DgGh9VGSPO6/          <- [premise] lane, business_discovery read (media withheld; logged-out fetch failed, fetched by shortcode through ig-fetch 1/8)
 - lane: premise
-- first-seen: 2026-11-24 | status: FRESH
+- first-seen: 2026-11-24 | status: STALE (2026-12-17)
 - stats-at-capture: 447 likes / 4 comments (5.0x account median), posted 2026-11-23, 344,627 followers
 - joke-structure: n/a — opener donor
 - the-beat: cut at 6.8s, after "It's not the abs" (caption holds 6.0-6.8s, mouth closed from ~6.4s; the "#1" card and her raised finger arrive at 7.0s, never let it in). Shorter option: cut at ~3.0s, after "obsessed with a man?", if the reel's own card carries the "not money, not abs"

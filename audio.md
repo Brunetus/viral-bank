@@ -11,6 +11,7 @@
      At 3-4 posts/day on one account alone that means 100+, not 20. Current
      pool: 170 entry lines as of 2026-10-18. The pool is over target, so the
      +5-per-scan floor no longer binds.
+     2026-12-17: +0 added, 1 RE-CONFIRMED ("Deck The Halls (Jazz)" Global Genius, SocialPilot early-December list); 1 search, pool 197.
      2026-12-14: +0 added, 3 RE-CONFIRMED ("Yellow" Coldplay, "Vogue" Madonna, "Deck The Halls (Jazz)" Global Genius, still on SocialPilot's Dec 2-10 list), 0 dropped. One search; no newer roundup, New Engen's "My Coffee Sounded Weird This Morning" is an original-audio gag with no artist, not added.
      2026-12-12: +0 added, 2 RE-CONFIRMED ("Deck The Halls (Jazz)" Global Genius and "White Xmas" Sabrina Carpenter, both on SocialPilot's Dec 2-10 list, White Xmas now in season), 0 dropped. One search; nothing new with a title AND artist.
      2026-12-11: +0 added, 3 RE-CONFIRMED ("Deck The Halls (Jazz)" Global Genius, "Yellow" Coldplay, "Vogue" Madonna, still on SocialPilot's Dec 2-10 list), 0 dropped. One search; New Engen's 12-04 note names a "My Coffee Sounded Weird This Morning" gag and SocialPilot a Hall & Oates grand-opening sound, neither with a title AND artist, so neither added.
@@ -932,7 +933,7 @@
 
 
 ## momentum
-"Deck The Halls (Jazz)" — Global Genius | shape: momentum | lane-fit: any | why: a 2026-12-02 to 12-10 roundup lists it at peak stage (~971K reels), the jazz carol behind Rockefeller Center's Santa-arrival reel; bright swing bed for any holiday reveal. Seasonal, shelf life to Dec 25 | start: from the top | confirmed: 2026-12-14
+"Deck The Halls (Jazz)" — Global Genius | shape: momentum | lane-fit: any | why: a 2026-12-02 to 12-10 roundup lists it at peak stage (~971K reels), the jazz carol behind Rockefeller Center's Santa-arrival reel; bright swing bed for any holiday reveal. Seasonal, shelf life to Dec 25 | start: from the top | confirmed: 2026-12-17
 "Vogue" — Madonna | shape: momentum | lane-fit: general | why: the same early-December roundup has it back for salon and outfit reels; the "strike a pose" hook turns a plain walk-in or reveal into a runway beat | start: the "strike a pose" hook | confirmed: 2026-12-14
 "Housewife" — Tate McRae | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (entry dated 2026-10-21, still on its page as of the 11-19 update) names it a rising soundtrack for confident, playful Reels; a strutting pop beat for a reveal or a swagger walk-in | start: the hook | confirmed: 2026-12-08
 "Good Girls Go Bad" — Cobra Starship ft. Leighton Meester | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (11-05 pick, still listed on its 11-19 update), a 2009 throwback hook used for before/after glow-up and night-out reveals; the chorus lands as an instant switch | start: the chorus | confirmed: 2026-11-29
