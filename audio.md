@@ -11,6 +11,7 @@
      At 3-4 posts/day on one account alone that means 100+, not 20. Current
      pool: 170 entry lines as of 2026-10-18. The pool is over target, so the
      +5-per-scan floor no longer binds.
+     2026-12-20: +0 added, 5 RE-CONFIRMED ("Deck The Halls (Jazz)" Global Genius, "Hot Cocoa Swing" and "December Magic" Peaceful Reveries, "White Xmas" Sabrina Carpenter, "Yellow" Coldplay, all on SocialPilot's December 2026 edition), 0 dropped; 3 searches, no roundup newer than Metricool Dec 2 / SocialBee TikTok Dec 17, pool 199.
      2026-12-19: +2 added ("Hot Cocoa Swing" and "December Magic", both Peaceful Reveries, SocialPilot December 2026 edition; no IG audio page indexed, url left absent), 0 re-confirmed, 0 dropped; 3 searches, pool 199.
      2026-12-18: +0 added, 1 RE-CONFIRMED ("Deck The Halls (Jazz)" Global Genius, SocialPilot early-December list again); 1 search, no roundup newer than Metricool Dec 2, pool 197.
      2026-12-17: +0 added, 1 RE-CONFIRMED ("Deck The Halls (Jazz)" Global Genius, SocialPilot early-December list); 1 search, pool 197.
@@ -846,8 +847,8 @@
 
 
 ## quiet-confession
-"December Magic" — Peaceful Reveries | shape: quiet-confession | lane-fit: any | why: SocialPilot's December 2026 edition pairs it with Hot Cocoa Swing as a top holiday sound, a soft seasonal bed for cozy winter reels; no-lyrics option when on-screen text needs reading time, best before Dec 25 | start: from the top | confirmed: 2026-12-19
-"Yellow" — Coldplay | shape: quiet-confession | lane-fit: any | why: named the "hello December" sound in an early-December 2026 roundup; soft, warm build that sits under a reflective month-opener or a sincere line without fighting it | start: the first verse | confirmed: 2026-12-14
+"December Magic" — Peaceful Reveries | shape: quiet-confession | lane-fit: any | why: SocialPilot's December 2026 edition pairs it with Hot Cocoa Swing as a top holiday sound, a soft seasonal bed for cozy winter reels; no-lyrics option when on-screen text needs reading time, best before Dec 25 | start: from the top | confirmed: 2026-12-20
+"Yellow" — Coldplay | shape: quiet-confession | lane-fit: any | why: named the "hello December" sound in an early-December 2026 roundup; soft, warm build that sits under a reflective month-opener or a sincere line without fighting it | start: the first verse | confirmed: 2026-12-20
 "November Rain" — Guns N' Roses | shape: quiet-confession | lane-fit: any | why: on Buffer's November 2026 list (published 11-03), the seasonal piano-ballad trend; the slow piano intro sits under a straight-faced confession | start: the piano intro | confirmed: 2026-11-23
 "Yummy Little Day" — @emilogue | shape: quiet-confession | lane-fit: family/food | why: 59K posts — sweet playful bed made for makers, bakers and small handmade moments; the warmest option on the current lists | start: from the top | confirmed: 2026-11-01
 "Patient Zero" — Taylor Swift | shape: quiet-confession | lane-fit: any | why: the closing line is the payoff the whole cut waits for, so it plays straight under a reveal held to the last beat; 53k reels and climbing in its first weeks | start: cold, land the final line on the reveal | confirmed: 2026-12-05
@@ -936,8 +937,8 @@
 
 
 ## momentum
-"Hot Cocoa Swing" — Peaceful Reveries | shape: momentum | lane-fit: any | why: SocialPilot's December 2026 edition names it among the week's most-used sounds (one listing ~571K reels, peak stage), a light no-vocal swing bed under holiday recipes, home styling and winter walks | start: from the top | confirmed: 2026-12-19
-"Deck The Halls (Jazz)" — Global Genius | shape: momentum | lane-fit: any | why: a 2026-12-02 to 12-10 roundup lists it at peak stage (~971K reels), the jazz carol behind Rockefeller Center's Santa-arrival reel; bright swing bed for any holiday reveal. Seasonal, shelf life to Dec 25 | start: from the top | confirmed: 2026-12-18
+"Hot Cocoa Swing" — Peaceful Reveries | shape: momentum | lane-fit: any | why: SocialPilot's December 2026 edition names it among the week's most-used sounds (one listing ~571K reels, peak stage), a light no-vocal swing bed under holiday recipes, home styling and winter walks | start: from the top | confirmed: 2026-12-20
+"Deck The Halls (Jazz)" — Global Genius | shape: momentum | lane-fit: any | why: a 2026-12-02 to 12-10 roundup lists it at peak stage (~971K reels), the jazz carol behind Rockefeller Center's Santa-arrival reel; bright swing bed for any holiday reveal. Seasonal, shelf life to Dec 25 | start: from the top | confirmed: 2026-12-20
 "Vogue" — Madonna | shape: momentum | lane-fit: general | why: the same early-December roundup has it back for salon and outfit reels; the "strike a pose" hook turns a plain walk-in or reveal into a runway beat | start: the "strike a pose" hook | confirmed: 2026-12-14
 "Housewife" — Tate McRae | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (entry dated 2026-10-21, still on its page as of the 11-19 update) names it a rising soundtrack for confident, playful Reels; a strutting pop beat for a reveal or a swagger walk-in | start: the hook | confirmed: 2026-12-08
 "Good Girls Go Bad" — Cobra Starship ft. Leighton Meester | shape: momentum | lane-fit: general | why: SocialBee's trending-songs log (11-05 pick, still listed on its 11-19 update), a 2009 throwback hook used for before/after glow-up and night-out reveals; the chorus lands as an instant switch | start: the chorus | confirmed: 2026-11-29
@@ -1016,7 +1017,7 @@
 
 "American Girls" — Harry Styles | shape: momentum | lane-fit: general/travel | why: credited to Harry Styles on SocialPilot's 09-10..24 list for road-trip and destination reels, a second sighting after the 09-10 deferral; driving bed for a moving-camera montage | start: from the top | confirmed: 2026-10-03
 
-"White Xmas" — Sabrina Carpenter | shape: momentum | lane-fit: any | why: listed as trending this week for decorating, baking and cosy-setup content. Banked for completeness and honesty about the source, but it is a December track surfacing in August — do not reach for it until the season turns | start: from the top | url: https://www.instagram.com/reels/audio/721741863307134/ | confirmed: 2026-12-12
+"White Xmas" — Sabrina Carpenter | shape: momentum | lane-fit: any | why: listed as trending this week for decorating, baking and cosy-setup content. Banked for completeness and honesty about the source, but it is a December track surfacing in August — do not reach for it until the season turns | start: from the top | url: https://www.instagram.com/reels/audio/721741863307134/ | confirmed: 2026-12-20
 
 "CHANEL" — Tyla | shape: momentum | lane-fit: general | why: the fashion/lifestyle drive track of the week — steady enough to carry fast cuts without the audio needing a payoff of its own | start: on the beat | url: https://www.instagram.com/reels/audio/821597896913989/ | confirmed: 2026-10-06
 
