@@ -197,6 +197,8 @@ dead 2026-11-06 (profile 404 on Instagram, gone not just unreadable; Grok relay)
 
 @aistartup.fren [saved] — added 2026-12-22 via Marcus's Saved Dg2mLHoxFmY (tombstone, tests 2/3/4). "Lan, AI startup fren", 9,676 followers, bio "ur AI founder fren / building startup in 🇺🇸". A real woman to camera doing AI-founder hot takes; readable (business). Her lines are about coding, not men, so expect rejects unless she does a dating take.
 @luizalyy [saved] — added 2026-12-22 via Marcus's Saved DgIIiZgRj6h (ungated, withheld). Luiza Lyy, 563,542 followers, bio "have you ever seen cake by the ocean?". Readable (business), 0/25 serving media_url; a real woman posting silent text cards over bikini and posing clips several times a day ("Instant green flag honestly", 2,843 likes, card about an older man). Fails test 1 (she does not speak) on what the feed shows.
+@ariia.hartt [saved] — added 2026-12-23 via Marcus's Saved Dgv2J5UtYQh (ungated, withheld). "aria", bio "NJ | 19y", 26,240 followers, readable (business), 13/25 serving media_url. A real girl posting to camera several times a day (hospitality jokes, relationship one-liners like 'everyone's allowed to have preferences until a guy has one'). Possible donor shape; gate each reel.
+@realrileybrown [saved] — added 2026-12-23 via Marcus's Saved DhOuWjfxOoM (tombstone, tests 1/2/4/8). Riley Brown, "#1 AI Educator", 347,266 followers, readable, 2/25 serving. A man to camera on AI tools with comment-for-DM funnels: fails test 1 by construction and guard 7 on most posts; a format/news read, not a donor source.
 
 ## Old lanes (tech / general / sports / family) — format-capture only since 2026-09-17
 

@@ -11,12 +11,14 @@ Filler rule: skip any shortcode already under `## processed` or already a catalo
 measures tests 5/6, rewrites the entry, and moves the line here as `re-measured`.
 
 ## inbox
+Dgv2J5UtYQh @ariia.hartt https://www.instagram.com/reel/Dgv2J5UtYQh/
 DgIIiZgRj6h @luizalyy https://www.instagram.com/reel/DgIIiZgRj6h/
 Dg3tGRxh97w @juminjuice https://www.instagram.com/reel/Dg3tGRxh97w/
 De3AroLzCnQ @acknowledge.ai https://www.instagram.com/reel/De3AroLzCnQ/
 DeQEB1GPiwt @dukegomez7 https://www.instagram.com/reel/DeQEB1GPiwt/
 Ddmw2IVg1T5 @ralphgambino https://www.instagram.com/reel/Ddmw2IVg1T5/
 Db_GfcHMXRj @zizi.build https://www.instagram.com/reel/Db_GfcHMXRj/
+<!-- 2026-12-23: read-saved.sh exit 0, 24 on grid, 2 new. DhOuWjfxOoM @realrileybrown tombstoned on caption (moved to processed). Dgv2J5UtYQh @ariia.hartt UNGATED, left here: older than her last 25 posts (no caption, no cover), logged-out fetch found no video (exit 2), throwaway paused. She is a 19-year-old real girl posting to camera several times a day (one 12-16 caption 'everyone's allowed to have preferences until a guy has one'), so a test-1 pass is possible; queued with the others. -->
 <!-- 2026-12-22: read-saved.sh exit 0, 24 on grid, 2 new. Dg2mLHoxFmY @aistartup.fren tombstoned on cover and caption (moved to processed). DgIIiZgRj6h @luizalyy UNGATED, left here: older than her last 25 posts (no caption, no cover), logged-out fetch found no video (exit 2), throwaway paused. Her readable feed is silent text cards over bikini/posing clips (12-19 'Instant green flag' card: 'When he is way older and has a little grey in his beard', fails tests 1/2), so expect a reject. The other five still queued. -->
 <!-- 2026-12-17: read-saved.sh exit 0, 24 on grid, 0 new. All five lines above still UNGATED and queued (withheld, throwaway paused since 11-27); not re-tried today. -->
 <!-- 2026-12-14: read-saved.sh exit 0, 24 on grid, 1 new (Dg3tGRxh97w @juminjuice, a STRONG lead: real girl to camera under the card "the hottest thing a man can do", 12,682 likes, tests 1/2/3/4/8 pass on the cover). Withheld on Graph (0/25 serving) and the logged-out fetch found no video (exit 2). UNGATED on test 6 only, queued FIRST in line when the throwaway pause lifts, or Marcus can save it by hand. Creator added to [saved]. -->
@@ -149,6 +151,7 @@ Db_GfcHMXRj @zizi.build https://www.instagram.com/reel/Db_GfcHMXRj/
 ## re-measure
 
 ## processed
+2026-12-23 DhOuWjfxOoM @realrileybrown https://www.instagram.com/reel/DhOuWjfxOoM/ — tombstone (tests 1/2/4/8, guard 7). A man, AI educator, 'Anthropic just released Opus 5.6', comment-for-DM funnel. Judged on caption.
 2026-12-22 Dg2mLHoxFmY @aistartup.fren https://www.instagram.com/reel/Dg2mLHoxFmY/ — tombstone (tests 2/3/4). A real woman to camera under the card "Vibe coding is dead / Cuck coding is in", a coding hot take with no premise about men and no blank. Judged on cover and caption.
 2026-12-06 DeAkRb_gJNc @zizi.build https://www.instagram.com/reel/DeAkRb_gJNc/ — tombstone (tests 1/8). A man at a desk under a long text card naming Claude, Cursor, Codex; caption "POV: you discovered AI agents". Judged on cover and caption.
 2026-12-04 DgQzRG-BoR4 @lucasyu.14 https://www.instagram.com/reel/DgQzRG-BoR4/ — tombstone (test 1). A man at a mic over a chess board, caption "this.". Judged on cover and caption.

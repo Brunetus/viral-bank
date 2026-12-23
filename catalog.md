@@ -106,7 +106,7 @@ touched.
 ## DgYVFXLoWDw — @datingwithgracie (Gracie Pleschourt, the real woman behind banked `DQvT1RngKx6`) to camera in the driver's seat of a car under a glass roof, cream zip hoodie over a black vest, long blonde hair, full-bleed 1080x1920, serif card "IF YOU WANT TO MAKE THE BEST 1ST IMPRESSION / On a first date..." then "Be a standout" and "Being a standout is much simpler...", white word captions mid-frame; says "If you want to really win a woman over on a first date, here's what you should do: be a standout. And this has literally nothing to do with the amount of money you make, how tall you are, or whether you rank top 10 in the sexiest man alive list. No, really, being a standout is much simpler than that." then answers it herself from 17.9s ("it's doing the small things, like opening doors...")
 - source: @datingwithgracie | https://www.instagram.com/reel/DgYVFXLoWDw/          <- [premise] lane, business_discovery read 12-01 (media withheld; logged-out public fetch failed 07:35; throwaway paused). Fetched logged out, no cookies, by Grok on 12-01 and attached to the Asana scan card; judged here
 - lane: premise
-- first-seen: 2026-12-01 | status: FRESH
+- first-seen: 2026-12-01 | status: STALE (2026-12-23)
 - stats-at-capture: 38 likes / 2 comments at the 07:30 probe, about 10 hours after posting (account median 702 over 25 posts, so too young to rank), 559,090 followers
 - joke-structure: n/a — opener donor
 - the-beat: cut at 17.9s, after "much simpler than that" (word ends 17.88s; "it's doing the small things" starts 17.88s with no gap, so trim a frame or two early and never let her answer in). Tighter option: cut at 14.4s after "sexiest man alive list" (eliminations done, blank implied but not spoken)
