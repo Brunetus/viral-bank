@@ -93,7 +93,7 @@ touched.
 ## DgdVkOIT6xc — @jilliangerhardt (Jillian Gerhardt, a real woman) to camera in the passenger seat of a truck, cream Santa sweatshirt, long highlighted hair, full-bleed 720x1280, small white top card "Husbands are impossible to buy Christmas presents for" plus bold word captions mid-frame with a red highlight word; says "Husbands are impossible to buy Christmas presents for. Because anything this man actually wants, he's already bought himself." then goes on about tools and "I don't need anything" to 70s
 - source: @jilliangerhardt | https://www.instagram.com/reel/DgdVkOIT6xc/          <- [saved] lane, business_discovery read in the 12-03 catch-up (the 07:30 scan stopped early on Mac sleep and skipped her); media_url served, judged here
 - lane: premise
-- first-seen: 2026-12-03 | status: FRESH (SEASONAL: Christmas gifting, best used before Dec 25)
+- first-seen: 2026-12-03 | status: STALE (2026-12-25) (was SEASONAL: Christmas gifting, best used before Dec 25)
 - stats-at-capture: 72,001 likes / 4,725 comments about 20 hours after posting, 4.4x her 16,251 median over 25 posts, 1,235,751 followers
 - joke-structure: n/a — opener donor
 - the-beat: cut at 4.05s, after "for." (word ends 4.00s, "Because" starts 4.16s, a clean gap). Longer option: cut at 7.2s after "he's already bought himself" (ends 7.16s, "And everything" starts 7.44s) and show the thing he already bought himself

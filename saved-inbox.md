@@ -11,6 +11,7 @@ Filler rule: skip any shortcode already under `## processed` or already a catalo
 measures tests 5/6, rewrites the entry, and moves the line here as `re-measured`.
 
 ## inbox
+<!-- 2026-12-25: read-saved.sh exit 0, 24 on grid, 0 new. Inbox empty. -->
 <!-- 2026-12-24: read-saved.sh exit 0, 24 on grid, 0 new. Downloads back on (Marcus 12-23): all 7 queued lines fetched through ig-fetch.sh (8/8 used today, one by an overnight session) and gated: 1 BANKED (Dg3tGRxh97w @juminjuice), 6 tombstoned. Inbox clear. -->
 <!-- 2026-12-23: read-saved.sh exit 0, 24 on grid, 2 new. DhOuWjfxOoM @realrileybrown tombstoned on caption (moved to processed). Dgv2J5UtYQh @ariia.hartt UNGATED, left here: older than her last 25 posts (no caption, no cover), logged-out fetch found no video (exit 2), throwaway paused. She is a 19-year-old real girl posting to camera several times a day (one 12-16 caption 'everyone's allowed to have preferences until a guy has one'), so a test-1 pass is possible; queued with the others. -->
 <!-- 2026-12-22: read-saved.sh exit 0, 24 on grid, 2 new. Dg2mLHoxFmY @aistartup.fren tombstoned on cover and caption (moved to processed). DgIIiZgRj6h @luizalyy UNGATED, left here: older than her last 25 posts (no caption, no cover), logged-out fetch found no video (exit 2), throwaway paused. Her readable feed is silent text cards over bikini/posing clips (12-19 'Instant green flag' card: 'When he is way older and has a little grey in his beard', fails tests 1/2), so expect a reject. The other five still queued. -->
