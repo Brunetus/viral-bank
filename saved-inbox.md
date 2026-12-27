@@ -11,6 +11,7 @@ Filler rule: skip any shortcode already under `## processed` or already a catalo
 measures tests 5/6, rewrites the entry, and moves the line here as `re-measured`.
 
 ## inbox
+<!-- 2026-12-27: read-saved.sh exit 0, 24 on grid, 1 new. DhYK5cbpt7p @rachelelizabethx0 fetched free on Graph and transcribed: tombstone (tests 2/3/4), moved to processed. Creator added to [saved]. Inbox empty. -->
 <!-- 2026-12-26: read-saved.sh exit 0, 24 on grid, 0 new. Inbox empty. -->
 <!-- 2026-12-25: read-saved.sh exit 0, 24 on grid, 0 new. Inbox empty. -->
 <!-- 2026-12-24: read-saved.sh exit 0, 24 on grid, 0 new. Downloads back on (Marcus 12-23): all 7 queued lines fetched through ig-fetch.sh (8/8 used today, one by an overnight session) and gated: 1 BANKED (Dg3tGRxh97w @juminjuice), 6 tombstoned. Inbox clear. -->
@@ -147,6 +148,7 @@ measures tests 5/6, rewrites the entry, and moves the line here as `re-measured`
 ## re-measure
 
 ## processed
+2026-12-27 DhYK5cbpt7p @rachelelizabethx0 https://www.instagram.com/reel/DhYK5cbpt7p/ — tombstone (tests 2/3/4). Sexual "stop asking Santa for the girl with the..." Christmas joke, she is the gift, no blank
 2026-12-24 Dgv2J5UtYQh @ariia.hartt https://www.instagram.com/reel/Dgv2J5UtYQh/ — tombstone (tests 2/3/4). Condom "red flag" rant, negative frame
 2026-12-24 DgIIiZgRj6h @luizalyy https://www.instagram.com/reel/DgIIiZgRj6h/ — tombstone (tests 2/3/4). "Latinas, we're gonna ruin your life", man is the victim, no blank
 2026-12-24 Dg3tGRxh97w @juminjuice https://www.instagram.com/reel/Dg3tGRxh97w/ — BANKED (fetched 12-24 via ig-fetch.sh; "the hottest thing a man can do is…", 3.0s spoken, holds to ~4.0s)

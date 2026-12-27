@@ -200,6 +200,8 @@ dead 2026-11-06 (profile 404 on Instagram, gone not just unreadable; Grok relay)
 @ariia.hartt [saved] — added 2026-12-23 via Marcus's Saved Dgv2J5UtYQh (ungated, withheld). "aria", bio "NJ | 19y", 26,240 followers, readable (business), 13/25 serving media_url. A real girl posting to camera several times a day (hospitality jokes, relationship one-liners like 'everyone's allowed to have preferences until a guy has one'). Possible donor shape; gate each reel.
 @realrileybrown [saved] — added 2026-12-23 via Marcus's Saved DhOuWjfxOoM (tombstone, tests 1/2/4/8). Riley Brown, "#1 AI Educator", 347,266 followers, readable, 2/25 serving. A man to camera on AI tools with comment-for-DM funnels: fails test 1 by construction and guard 7 on most posts; a format/news read, not a donor source.
 
+@rachelelizabethx0 [saved] — added 2026-12-27 via Marcus's Saved DhYK5cbpt7p (tombstone, tests 2/3/4). Rachel Elizabeth Slocum, 1,096,940 followers, bio "I like to laugh... Host @againstalloddspod, Boy Mom". Readable (business), 24/25 serving media_url. A real woman to camera doing mom, sobriety and dog comedy plus rug-cleaning reaction clips; a premise about men is rare on her feed.
+
 ## Old lanes (tech / general / sports / family) — format-capture only since 2026-09-17
 
 One account per line: `@handle [lane] — why it's watched`. The lane tag
