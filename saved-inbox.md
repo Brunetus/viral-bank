@@ -11,6 +11,7 @@ Filler rule: skip any shortcode already under `## processed` or already a catalo
 measures tests 5/6, rewrites the entry, and moves the line here as `re-measured`.
 
 ## inbox
+<!-- 2026-12-28: read-saved.sh exit 0, 24 on grid, 0 new. Inbox empty. -->
 <!-- 2026-12-27: read-saved.sh exit 0, 24 on grid, 1 new. DhYK5cbpt7p @rachelelizabethx0 fetched free on Graph and transcribed: tombstone (tests 2/3/4), moved to processed. Creator added to [saved]. Inbox empty. -->
 <!-- 2026-12-26: read-saved.sh exit 0, 24 on grid, 0 new. Inbox empty. -->
 <!-- 2026-12-25: read-saved.sh exit 0, 24 on grid, 0 new. Inbox empty. -->

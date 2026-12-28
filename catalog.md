@@ -19,6 +19,24 @@ re-downloading a clip already judged. FRESH clips and entries are never
 touched.
 
 <!-- entries below, newest first -->
+## Dhev7bxRO6Y — @chelskocoaching (Chelsko) sits on a low couch in a white corset top and jeans, long brown hair, gold necklaces, leaning toward the camera; a small white card at the top reads "the one thing that made me obsessed" and her own word captions run across the middle
+- source: @chelskocoaching | https://www.instagram.com/reel/Dhev7bxRO6Y/          <- [premise] probe 12-28; Graph withholds media, the logged-out fetch had no video (exit 2), fetched through ig-fetch.sh (1/8)
+- lane: premise
+- first-seen: 2026-12-28 | status: FRESH
+- stats-at-capture: 116 likes / 5 comments about 2h after posting (2026-12-28 05:27 UTC). The account's median is 1 today because she bulk-reposted about 20 old clips at 0 likes the same morning, so no ratio means anything; [premise] lane, no spike bar. 374,247 followers, bio "I help men attract healthy love"
+- joke-structure: n/a — opener donor
+- the-beat: cut at 4.5s. "gesture" ends about 4.25s, there is a breath to 4.55s, and "He remembered…" starts at 4.6s (audio energy, 50 ms steps)
+- audio-model: original sound (attach in-app, NEVER bake — rule 92)
+- her-audio: original sound, her voice, clean and close-miked; ig-fetch logged its audio page https://www.instagram.com/reels/audio/30079122701726048/
+- pairs-with: one small thing he did that she noticed, shown straight away: the app he built her, the bug he fixed before she asked, the plan he made. Her own story is "he remembered", so a payoff of something he built or remembered for her fits her words
+- premise: "I went from kind of liking him to obsessed in a moment. It was not a big gesture." (card: "the one thing that made me obsessed")
+- slot: "it was not a big gesture" -> the ONE small thing he did. The claim plus its elimination leaves one blank, the same shape as `one_thing`'s "not money, not power". Payoffs: one Claude-built thing he shows her / him remembering her thing with a tool he made
+- setup-length: 4.5s (0.00-4.5, premise complete with its elimination). Right inside the 4-5s winning band. "I went from kind of liking him to obsessed in a moment" alone ends about 3.0s if the architect wants it shorter
+- hero-test: hero. He is the one who made her obsessed, and the line praises something he did. Her later answer ("he remembered… women fall for being remembered") is also positive, but it is cut away
+- addresses: men (caption "Men, watch this one to the end"; her whole account talks to men) / recognises: the man watching. Same person
+- original: yes — creator's own upload (uploader @chelskocoaching per ig-fetch), no watermark. Her second banked donor after DYH7OUkMOUw (10-17)
+- clean-window: n/a — OPENER donor (her setup card IS the hook)
+- file: clips/Dhev7bxRO6Y.mp4 (25.66s, 464x848 H.264 + HE-AAC). ⚠ LOW RES: only 464x848, below the usual 720p, so check sharpness at full-screen before it opens a reel. Only 0.00-4.5 is the donor beat
 ## Dg3tGRxh97w — @juminjuice (cassidy) handheld selfie in a dim beige room, long black hair, gold necklaces, small burned white card at the top "the hottest thing a man can do" on every frame; she smiles and says the premise, then a long silent thinking look up and away
 - source: @juminjuice | https://www.instagram.com/reel/Dg3tGRxh97w/          <- Marcus's Saved (read-saved.sh 12-14), queued on the throwaway pause; fetched 12-24 through ig-fetch.sh (Graph withholds it, logged-out fetch exit 2 on 12-14)
 - lane: premise
