@@ -11,6 +11,7 @@ Filler rule: skip any shortcode already under `## processed` or already a catalo
 measures tests 5/6, rewrites the entry, and moves the line here as `re-measured`.
 
 ## inbox
+<!-- 2026-12-29: read-saved.sh exit 0, 24 on grid, 2 new. Both withheld (logged-out fetch exit 2), fetched via ig-fetch.sh and gated: DherjL0Pej_ @blink.moto tombstone (tests 1/4) + playbook #119, DhdEmTJKN-J @rawjuicyfit tombstone (tests 1/2/4). Both creators added to [saved]. Inbox empty. -->
 <!-- 2026-12-28: read-saved.sh exit 0, 24 on grid, 0 new. Inbox empty. -->
 <!-- 2026-12-27: read-saved.sh exit 0, 24 on grid, 1 new. DhYK5cbpt7p @rachelelizabethx0 fetched free on Graph and transcribed: tombstone (tests 2/3/4), moved to processed. Creator added to [saved]. Inbox empty. -->
 <!-- 2026-12-26: read-saved.sh exit 0, 24 on grid, 0 new. Inbox empty. -->
@@ -149,6 +150,8 @@ measures tests 5/6, rewrites the entry, and moves the line here as `re-measured`
 ## re-measure
 
 ## processed
+2026-12-29 DherjL0Pej_ @blink.moto https://www.instagram.com/reel/DherjL0Pej_/ — tombstone (tests 1/4) + format capture (playbook #119). Zipper stock shot and her Yamaha in a garage under a voiceover sound, "it's not actually your penis that hurts you, what hurts you is not owning a motorcycle"; no woman on camera, fills its own blank
+2026-12-29 DhdEmTJKN-J @rawjuicyfit https://www.instagram.com/reel/DhdEmTJKN-J/ — tombstone (tests 1/2/4). Bali restaurant "ranked lobby" skit over a song, no premise about men
 2026-12-27 DhYK5cbpt7p @rachelelizabethx0 https://www.instagram.com/reel/DhYK5cbpt7p/ — tombstone (tests 2/3/4). Sexual "stop asking Santa for the girl with the..." Christmas joke, she is the gift, no blank
 2026-12-24 Dgv2J5UtYQh @ariia.hartt https://www.instagram.com/reel/Dgv2J5UtYQh/ — tombstone (tests 2/3/4). Condom "red flag" rant, negative frame
 2026-12-24 DgIIiZgRj6h @luizalyy https://www.instagram.com/reel/DgIIiZgRj6h/ — tombstone (tests 2/3/4). "Latinas, we're gonna ruin your life", man is the victim, no blank

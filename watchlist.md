@@ -201,6 +201,8 @@ dead 2026-11-06 (profile 404 on Instagram, gone not just unreadable; Grok relay)
 @realrileybrown [saved] — added 2026-12-23 via Marcus's Saved DhOuWjfxOoM (tombstone, tests 1/2/4/8). Riley Brown, "#1 AI Educator", 347,266 followers, readable, 2/25 serving. A man to camera on AI tools with comment-for-DM funnels: fails test 1 by construction and guard 7 on most posts; a format/news read, not a donor source.
 
 @rachelelizabethx0 [saved] — added 2026-12-27 via Marcus's Saved DhYK5cbpt7p (tombstone, tests 2/3/4). Rachel Elizabeth Slocum, 1,096,940 followers, bio "I like to laugh... Host @againstalloddspod, Boy Mom". Readable (business), 24/25 serving media_url. A real woman to camera doing mom, sobriety and dog comedy plus rug-cleaning reaction clips; a premise about men is rare on her feed.
+@blink.moto [saved] — added 2026-12-29 via Marcus's Saved DherjL0Pej_ (tombstone, tests 1/4; format captured as playbook #119). Madi, 14,617 followers, Seattle sportbike rider (Yamaha R7, Ducati Panigale V2), bio links discounts. Readable (business), 0/25 serving media_url. Motorcycle lifestyle reels, mostly b-roll of her bikes under captions and sounds; no talking-to-camera premise about men on the recent feed.
+@rawjuicyfit [saved] — added 2026-12-29 via Marcus's Saved DhdEmTJKN-J (tombstone, tests 1/2/4). Laetitia, "Fruitologist" water-fasting and juicing coach in Bali, 21,887 followers. Readable (business), 5/25 serving media_url. Bali lifestyle skits and juice clips ("Nothing can prepare you for..."); no premise about men.
 
 ## Old lanes (tech / general / sports / family) — format-capture only since 2026-09-17
 
