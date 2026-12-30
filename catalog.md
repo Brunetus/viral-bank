@@ -19,6 +19,25 @@ re-downloading a clip already judged. FRESH clips and entries are never
 touched.
 
 <!-- entries below, newest first -->
+## DhigDKRhJY_ — @chelskocoaching (Chelsko) leans into the camera in a white corset top and jeans, long brown hair, gold necklaces, a small white card at the top "to the man who plans every date" and her own word captions across the middle; at 4.9s she sits back and the shot widens
+- source: @chelskocoaching | https://www.instagram.com/reel/DhigDKRhJY_/          <- [premise] probe 12-30; Graph withholds media, fetched free through the logged-out ig-fetch-public.sh (1/8 public, 0 cookie budget)
+- lane: premise
+- first-seen: 2026-12-30 | status: FRESH
+- stats-at-capture: 0 likes / 0 comments at the 12-30 probe (posted 2026-12-29 16:25 UTC; she posted ~15 reels that day and the batch all read 0, so no ratio means anything); [premise] lane, no spike bar. 376,436 followers, bio "I help men attract healthy love", real person (her DYH7OUkMOUw and Dhev7bxRO6Y were banked before)
+- joke-structure: n/a — opener donor
+- the-beat: cut at 4.6s, the frame "is that it?" finishes on (Whisper segment 0.00-4.58; "You booked the table" starts at 4.94)
+- audio-model: original sound (attach in-app, NEVER bake — rule 92)
+- her-audio: original sound, her voice, clean and close-miked; the logged-out fetch does not log an audio page, so pick her sound from the reel in-app
+- pairs-with: the extra thing he does that nobody counts: the app he built for the date, the tool that planned it, the thing he made her. Her line asks "is that it?", so the payoff answers it with one more thing he brings
+- premise: "The man that plans every date, pays, drives, and still gets asked, is that it?" (card: "to the man who plans every date")
+- slot: "plans, pays, drives... is that it?" -> the one more thing he brings. Her list of what he already does works like "not money, not power", and "is that it?" leaves one blank for the payoff object. Payoffs: his Claude-built app for her / the itinerary his agent planned
+- setup-length: 4.6s (0.00-4.58, premise complete). Inside the 4-5s winning band. The rest (4.9-18.6s) is her answer to men ("you were allowed to ask for something back... the right woman gives them without a quiz"), cut away
+- hero-test: hero. He is the one doing everything right, and the doubt sits with whoever asks "is that it?". The viewer is the man she is defending
+- addresses: men (the card and her line say "to the man", from 4.9s she says "you"; caption "Men, watch this one to the end") / recognises: the man watching. Same person
+- original: yes — creator's own upload (uploader @chelskocoaching per ig-fetch-public), no watermark. Her third banked donor
+- clean-window: n/a — OPENER donor (her setup card IS the hook)
+- file: clips/DhigDKRhJY_.mp4 (19.04s, 464x848 H.264 + HE-AAC). ⚠ LOW RES: only 464x848, check sharpness at full-screen before it opens a reel. Only 0.00-4.6 is the donor beat
+## DhBNEWsTcGh — [NOT BANKED] tombstone (tests 1/2/4, guard 7) @kingryan ([saved]), from Marcus's Saved. Ryan Garcia, pro boxer, 13.6M followers. Caption "I fight with passion every punch I throw comes from my soul. Catch the same passion and aggression Feb 6th": a man promoting his own fight, no premise about men, no slot. Judged on the Graph caption, no fetch spent · https://www.instagram.com/reel/DhBNEWsTcGh/ · first-seen 2026-12-30
 ## Dhev7bxRO6Y — @chelskocoaching (Chelsko) sits on a low couch in a white corset top and jeans, long brown hair, gold necklaces, leaning toward the camera; a small white card at the top reads "the one thing that made me obsessed" and her own word captions run across the middle
 - source: @chelskocoaching | https://www.instagram.com/reel/Dhev7bxRO6Y/          <- [premise] probe 12-28; Graph withholds media, the logged-out fetch had no video (exit 2), fetched through ig-fetch.sh (1/8)
 - lane: premise
@@ -85,7 +104,7 @@ touched.
 ## Dgp-71mRmbp — @brennaberg low-angle handheld selfie, lilac zip sweater, beige ceiling behind, full-bleed, small burned white card at the top "I think my favourite thing about men is" (visible 0-2s on a 1 fps sheet, gone by 3s), then a long silent "thinking" stare
 - source: @brennaberg | https://www.instagram.com/reel/Dgp-71mRmbp/          <- watchlist [premise] lane, scan 12-08 queued it (Graph withholds the video); fetched logged out by Grok with yt-dlp 12-08 and attached to Asana card 1220037126947603
 - lane: premise
-- first-seen: 2026-12-08 | status: FRESH
+- first-seen: 2026-12-08 | status: STALE (2026-12-30)
 - stats-at-capture: 9,732 likes / 127 comments at the 12-08 probe, posted 2026-12-07 17:38 UTC; her video median 130 likes at that probe, so about 75x; 380,431 followers. Caption is only hashtags (#relationships #friendship #bestfriend)
 - joke-structure: n/a — opener donor. HER own joke is the anti-answer: 9s of silent searching, then "You actually think I had something?" (12.10-13.76s), which makes men the butt. That payoff is cut away; never let the stare run long
 - the-beat: cut at 3.05s, right after the drawn-out "is...". Word stamps (mlx-whisper): I 0.00 / think 0.26 / my 0.38 / favorite 0.64 / thing 1.04 / about 1.30 / men 1.66 / is... 2.08-3.00. Loudness: speech -13 to -20 dB to 3.0s, then -54 to -63 dB (dead silence) from 3.0s to about 11.5s

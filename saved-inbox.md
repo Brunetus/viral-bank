@@ -11,6 +11,7 @@ Filler rule: skip any shortcode already under `## processed` or already a catalo
 measures tests 5/6, rewrites the entry, and moves the line here as `re-measured`.
 
 ## inbox
+<!-- 2026-12-30: read-saved.sh exit 0, 24 on grid, 1 new. DhBNEWsTcGh @kingryan (Ryan Garcia, boxer) tombstoned on caption (a man, a fight promo, no premise about men), moved to processed. Creator added to [saved]. Inbox empty. -->
 <!-- 2026-12-29: read-saved.sh exit 0, 24 on grid, 2 new. Both withheld (logged-out fetch exit 2), fetched via ig-fetch.sh and gated: DherjL0Pej_ @blink.moto tombstone (tests 1/4) + playbook #119, DhdEmTJKN-J @rawjuicyfit tombstone (tests 1/2/4). Both creators added to [saved]. Inbox empty. -->
 <!-- 2026-12-28: read-saved.sh exit 0, 24 on grid, 0 new. Inbox empty. -->
 <!-- 2026-12-27: read-saved.sh exit 0, 24 on grid, 1 new. DhYK5cbpt7p @rachelelizabethx0 fetched free on Graph and transcribed: tombstone (tests 2/3/4), moved to processed. Creator added to [saved]. Inbox empty. -->
@@ -150,6 +151,7 @@ measures tests 5/6, rewrites the entry, and moves the line here as `re-measured`
 ## re-measure
 
 ## processed
+2026-12-30 DhBNEWsTcGh @kingryan https://www.instagram.com/reel/DhBNEWsTcGh/ — tombstone (tests 1/2/4, guard 7). Ryan Garcia (13.6M followers), caption "I fight with passion every punch I throw comes from my soul. Catch the same passion and aggression Feb 6th": a man, promoting his own fight, no slot. Judged on the Graph caption (posted 12-16, inside his 25), no fetch spent
 2026-12-29 DherjL0Pej_ @blink.moto https://www.instagram.com/reel/DherjL0Pej_/ — tombstone (tests 1/4) + format capture (playbook #119). Zipper stock shot and her Yamaha in a garage under a voiceover sound, "it's not actually your penis that hurts you, what hurts you is not owning a motorcycle"; no woman on camera, fills its own blank
 2026-12-29 DhdEmTJKN-J @rawjuicyfit https://www.instagram.com/reel/DhdEmTJKN-J/ — tombstone (tests 1/2/4). Bali restaurant "ranked lobby" skit over a song, no premise about men
 2026-12-27 DhYK5cbpt7p @rachelelizabethx0 https://www.instagram.com/reel/DhYK5cbpt7p/ — tombstone (tests 2/3/4). Sexual "stop asking Santa for the girl with the..." Christmas joke, she is the gift, no blank
