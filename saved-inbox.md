@@ -11,6 +11,7 @@ Filler rule: skip any shortcode already under `## processed` or already a catalo
 measures tests 5/6, rewrites the entry, and moves the line here as `re-measured`.
 
 ## inbox
+<!-- 2027-01-02: read-saved.sh exit 0, 24 on grid, 0 new. Inbox empty. -->
 <!-- 2027-01-01: read-saved.sh exit 0, 24 on grid, 0 new. Inbox empty. -->
 <!-- 2026-12-30: read-saved.sh exit 0, 24 on grid, 1 new. DhBNEWsTcGh @kingryan (Ryan Garcia, boxer) tombstoned on caption (a man, a fight promo, no premise about men), moved to processed. Creator added to [saved]. Inbox empty. -->
 <!-- 2026-12-29: read-saved.sh exit 0, 24 on grid, 2 new. Both withheld (logged-out fetch exit 2), fetched via ig-fetch.sh and gated: DherjL0Pej_ @blink.moto tombstone (tests 1/4) + playbook #119, DhdEmTJKN-J @rawjuicyfit tombstone (tests 1/2/4). Both creators added to [saved]. Inbox empty. -->
